@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mobile Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}
+a{color:inherit}
+.ey{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.dk .ey{color:#B6A584}
+.sf{font-family:'Cormorant Garamond',serif}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:38px;line-height:1.04;letter-spacing:-.015em;margin-top:16px}
+.h2 em{font-style:italic;color:#6F6040}
+.dk .h2 em{color:#B6A584}
+.t{font-size:15px;line-height:1.7;color:#4a4f55}
+.dk .t{color:rgba(242,239,232,.78)}
+.btn{display:flex;justify-content:center;align-items:center;gap:10px;min-height:52px;padding:0 24px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30}
+.btn.g{background:transparent;color:#252A30}
+</style>
+</helmet>
+<div style="width:390px;background:#F2EFE8;overflow:hidden">
+  <div style="background:#252A30;color:rgba(242,239,232,.8);font-size:11px;padding:9px 20px;text-align:center">Los Angeles, CA &middot; Mon&ndash;Fri 9&ndash;5 PT</div>
+  <header style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid rgba(37,42,48,.14)">
+    <a href="Main.dc.html" style="display:flex;align-items:center;gap:10px;text-decoration:none">
+      <span aria-hidden="true" style="width:30px;height:38px;border:1.5px solid #252A30;border-radius:15px 15px 0 0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:12px">JAS</span>
+      <span class="sf" style="font-weight:600;font-size:17px;line-height:1.05">James Andrew Smith<br>&amp; Associates</span>
+    </a>
+    <button type="button" aria-label="Open menu" style="width:48px;height:48px;border:1px solid rgba(37,42,48,.3);background:transparent;display:flex;flex-direction:column;justify-content:center;gap:6px;align-items:center;cursor:pointer"><span style="width:20px;height:1.5px;background:#252A30"></span><span style="width:20px;height:1.5px;background:#252A30"></span></button>
+  </header>
+
+  <section style="padding:44px 20px 56px">
+    <p class="ey">Trademark &amp; IP litigation</p>
+    <h1 class="sf" style="font-weight:500;font-size:50px;line-height:.98;letter-spacing:-.02em;margin-top:20px">Protecting Intellectual Property. <em style="color:#6F6040">Enforcing Your Rights.</em> Pursuing What Matters.</h1>
+    <p class="t" style="margin-top:22px;font-size:16px">Strategic intellectual property representation for businesses and brand owners navigating trademark disputes, TTAB proceedings, infringement matters, and financial remedies.</p>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:30px"><a class="btn" href="Contact.dc.html">Request a Consultation &rarr;</a><a class="btn g" href="Practice.dc.html">Practice Areas</a></div>
+    <div style="margin-top:44px;height:360px;background:#252A30;border-radius:195px 195px 0 0;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div aria-hidden="true" style="position:absolute;inset:16px;border:1px solid rgba(182,165,132,.5);border-radius:179px 179px 0 0"></div>
+      <div aria-hidden="true" style="position:absolute;inset:36px;border:1px solid rgba(182,165,132,.25);border-radius:159px 159px 0 0"></div>
+      <span class="sf" aria-hidden="true" style="position:relative;font-size:130px;line-height:1;font-style:italic;color:#B6A584">&reg;</span>
+      <p class="sf" style="position:relative;font-size:21px;font-style:italic;color:#F2EFE8">Registered. Defended. Enforced.</p>
+    </div>
+  </section>
+
+  <section class="dk" style="background:#252A30;color:#F2EFE8;padding:56px 20px">
+    <p class="ey">TTAB Expertise</p>
+    <h2 class="h2">Where registrations are <em>won, challenged and lost.</em></h2>
+    <p class="t" style="margin-top:20px">Oppositions and cancellations are litigated on a record: pleadings, discovery, testimony and briefs.</p>
+    <div style="margin-top:32px;position:relative;padding-left:30px">
+      <div aria-hidden="true" style="position:absolute;left:6px;top:6px;bottom:6px;width:1px;background:rgba(182,165,132,.5)"></div>
+      <sc-for list="{{stages}}" as="s" hint-placeholder-count="5">
+        <div style="position:relative;padding-bottom:20px"><span aria-hidden="true" style="position:absolute;left:-30px;top:6px;width:13px;height:13px;border:1px solid #B6A584;background:#252A30;transform:rotate(45deg)"></span><p class="sf" style="font-size:24px;font-weight:500">{{s}}</p></div>
+      </sc-for>
+    </div>
+    <a class="btn" href="TTAB.dc.html" style="margin-top:12px;background:#B6A584;color:#252A30;border-color:#B6A584">TTAB Representation &rarr;</a>
+  </section>
+
+  <section style="padding:56px 20px">
+    <p class="ey">Practice Areas</p>
+    <h2 class="h2">Focused on disputes that <em>define a brand.</em></h2>
+    <div style="margin-top:28px;border-bottom:1px solid rgba(37,42,48,.25)">
+      <sc-for list="{{areas}}" as="a" hint-placeholder-count="6">
+        <a href="Practice.dc.html" style="display:flex;justify-content:space-between;align-items:center;min-height:64px;border-top:1px solid rgba(37,42,48,.25);text-decoration:none;gap:12px"><span class="sf" style="font-size:25px;font-weight:500;line-height:1.1"><span style="font-style:italic;color:#6F6040;font-size:18px;margin-right:12px">{{a.n}}</span>{{a.t}}</span><span aria-hidden="true">&rarr;</span></a>
+      </sc-for>
+    </div>
+  </section>
+
+  <section class="dk" style="background:#252A30;color:#F2EFE8;padding:56px 20px">
+    <p class="ey">Firm Experience</p>
+    <span style="display:inline-block;margin-top:14px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #B6A584;color:#B6A584;padding:5px 9px">Client-reported &middot; pending verification</span>
+    <div style="margin-top:28px;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(182,165,132,.4)">
+      <sc-for list="{{stats}}" as="s" hint-placeholder-count="4">
+        <div style="padding:22px 12px 14px 0;border-bottom:1px solid rgba(182,165,132,.2)"><p class="sf" style="font-size:52px;line-height:1;font-weight:500">{{s.v}}</p><p style="margin-top:8px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B6A584">{{s.l}}</p></div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="padding:56px 20px;background:#E8E6E1">
+    <p class="ey">Damages &amp; Compensation</p>
+    <h2 class="h2">Remedies that reflect <em>the value of the brand.</em></h2>
+    <p class="t" style="margin-top:18px">Monetary relief is never automatic and no outcome is guaranteed.</p>
+    <a class="btn" href="Damages.dc.html" style="margin-top:24px">Learn more &rarr;</a>
+  </section>
+
+  <section style="background:#353A40;color:#F2EFE8;padding:56px 20px 40px">
+    <h2 class="sf" style="font-weight:500;font-size:42px;line-height:1">Discuss your matter <em style="color:#B6A584">with the firm.</em></h2>
+    <a class="btn" href="Contact.dc.html" style="margin-top:28px;background:#B6A584;color:#252A30;border-color:#B6A584">Request a Consultation &rarr;</a>
+    <p style="margin-top:24px;font-size:12px;line-height:1.7;color:rgba(242,239,232,.7)">Submitting an inquiry does not create an attorney-client relationship.</p>
+    <div style="margin-top:36px;padding-top:24px;border-top:1px solid rgba(182,165,132,.3);font-size:13px;line-height:1.8;color:rgba(242,239,232,.8)">6060 Center Dr, 10th Floor<br>Los Angeles, CA 90045<br>info@jamesandrewassociates.com<br>Tel: [pending]</div>
+    <p style="margin-top:24px;font-size:11px;line-height:1.7;color:rgba(242,239,232,.65)">Attorney advertising. Not legal advice. Prior results do not guarantee a similar outcome.</p>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      stages: ['Pleadings', 'Discovery', 'Trial', 'Briefing & Hearing', 'Decision'],
+      areas: [{ n: '01', t: 'TTAB Opposition' }, { n: '02', t: 'TTAB Cancellation' }, { n: '03', t: 'Infringement Litigation' }, { n: '04', t: 'Damages & Recovery' }, { n: '05', t: 'Enforcement' }, { n: '06', t: 'Registration' }],
+      stats: [{ v: '100+', l: 'TTAB proceedings' }, { v: '40+', l: 'Oppositions' }, { v: '80+', l: 'Cases won' }, { v: '$15M+', l: 'Recoveries' }]
+    };
+  }
+}
+</script>
+</body>
+</html>

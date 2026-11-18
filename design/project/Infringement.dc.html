@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trademark Infringement</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.dk .ey{color:#B6A584}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.dk .h2 em{color:#B6A584}
+.lead{font-size:17.5px;line-height:1.75;color:#4a4f55}
+.dk .lead{color:rgba(242,239,232,.78)}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.dk .t{color:rgba(242,239,232,.76)}
+.sf{font-family:'Cormorant Garamond',serif}
+.ph{background:repeating-linear-gradient(135deg,#E8E6E1 0 10px,#EEEBE4 10px 20px);color:#4a4f55;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:20px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30;transition:all .25s}
+.btn:hover{background:#B6A584;color:#252A30;border-color:#B6A584}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="light" crumb="Trademark Infringement" eyebrow="Practice &middot; Enforcement &amp; litigation" title="When your mark is used" title-em="without your consent." lead="Trademark infringement undermines the goodwill a brand has earned. The firm helps owners evaluate the options and enforce their rights." hint-size="100%,560px"></dc-import>
+
+<section class="sec" style="background:#F2EFE8;padding-top:0">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px 96px;align-items:start">
+    <div>
+      <p class="ey">01 &mdash; Overview</p>
+      <h2 class="h2" style="margin-top:20px">What is trademark <em>infringement?</em></h2>
+      <p class="lead" style="margin-top:28px">Infringement generally occurs when another party uses a mark that is likely to cause confusion about the source of goods or services. The question is not whether the marks are identical, but whether consumers are likely to be misled.</p>
+      <p class="t" style="margin-top:18px">Strength of the mark, similarity, relatedness of the goods and evidence of actual confusion are among the factors courts consider.</p>
+    </div>
+    <div class="ph" style="height:clamp(360px,38vw,520px);border-radius:220px 220px 0 0;max-width:420px;width:100%;justify-self:center">Image placeholder<br>Product &amp; packaging</div>
+  </div>
+</section>
+
+<section class="sec dk" style="background:#252A30;color:#F2EFE8">
+  <div class="w">
+    <p class="ey">02 &mdash; Common Situations</p>
+    <h2 class="h2" style="margin-top:20px;max-width:760px">Unauthorized use and <em>brand misuse.</em></h2>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:rgba(182,165,132,.3);border:1px solid rgba(182,165,132,.3)">
+      <sc-for list="{{situations}}" as="s" hint-placeholder-count="6">
+        <div style="background:#252A30;padding:34px 30px;min-height:200px">
+          <p class="sf" style="font-size:22px;font-style:italic;color:#B6A584">{{s.n}}</p>
+          <h3 class="sf" style="font-size:28px;font-weight:500;line-height:1.1;margin-top:16px">{{s.t}}</h3>
+          <p class="t" style="margin-top:10px;font-size:14px">{{s.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#F2EFE8">
+  <div class="w">
+    <p class="ey">03 &mdash; Enforcement &amp; Litigation Options</p>
+    <h2 class="h2" style="margin-top:20px;max-width:780px">A response matched <em>to the dispute.</em></h2>
+    <div style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;border-top:1px solid rgba(37,42,48,.3)">
+      <sc-for list="{{ladder}}" as="l" hint-placeholder-count="4">
+        <div style="padding:30px 26px 10px 0;position:relative">
+          <span aria-hidden="true" style="position:absolute;top:-6px;left:0;width:11px;height:11px;background:#F2EFE8;border:1px solid #6F6040;transform:rotate(45deg)"></span>
+          <p class="ey" style="margin-top:10px;font-size:11px">{{l.n}}</p>
+          <h3 class="sf" style="font-size:30px;font-weight:500;line-height:1.1;margin-top:12px">{{l.t}}</h3>
+          <p class="t" style="margin-top:12px;font-size:14px">{{l.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#E8E6E1">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">04 &mdash; Remedies &amp; Damages</p>
+      <h2 class="h2" style="margin-top:20px">Available legal <em>remedies.</em></h2>
+      <p class="lead" style="margin-top:24px">Depending on the case, a court may order a party to stop the infringing use and may consider monetary relief. Nothing is guaranteed.</p>
+      <p style="margin-top:28px"><a class="btn" href="Damages.dc.html">Damages &amp; Compensation &rarr;</a></p>
+    </div>
+    <ul style="list-style:none">
+      <sc-for list="{{remedies}}" as="r" hint-placeholder-count="5">
+        <li style="padding:20px 0;border-top:1px solid rgba(37,42,48,.25);display:flex;justify-content:space-between;gap:20px"><span class="sf" style="font-size:27px;font-weight:500">{{r.t}}</span><span class="t" style="font-size:13.5px;max-width:240px;text-align:right">{{r.d}}</span></li>
+      </sc-for>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div><p class="ey">05 &mdash; Frequently Asked</p><h2 class="h2" style="margin-top:20px;font-size:clamp(30px,3.6vw,52px)">Questions about <em>infringement.</em></h2></div>
+    <div style="border-bottom:1px solid rgba(37,42,48,.2)">
+      <sc-for list="{{faqs}}" as="q" hint-placeholder-count="4">
+        <details style="border-top:1px solid rgba(37,42,48,.2);padding:22px 0">
+          <summary style="display:flex;justify-content:space-between;gap:20px;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:500;line-height:1.2"><span>{{q.q}}</span><span aria-hidden="true" style="color:#6F6040;font-size:26px;line-height:1">+</span></summary>
+          <p class="t" style="margin-top:14px;max-width:560px">{{q.a}}</p>
+        </details>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      situations: [
+        { n: '01', t: 'Look-alike branding', d: 'A competitor adopts a name or logo that resembles yours.' },
+        { n: '02', t: 'Counterfeit goods', d: 'Products sold bearing your mark without authorization.' },
+        { n: '03', t: 'Marketplace misuse', d: 'Listings and storefronts that trade on your brand online.' },
+        { n: '04', t: 'Domain and social handles', d: 'Names registered to divert your customers.' },
+        { n: '05', t: 'Former licensee or partner', d: 'Use of the mark beyond the scope of permission.' },
+        { n: '06', t: 'Keyword and ad misuse', d: 'Advertising that creates confusion about the source.' }
+      ],
+      ladder: [
+        { n: 'Stage 01', t: 'Evaluate', d: 'Assess rights, use and the strength of the claim.' },
+        { n: 'Stage 02', t: 'Demand', d: 'Cease-and-desist and negotiated resolution.' },
+        { n: 'Stage 03', t: 'Platform action', d: 'Takedowns and complaints where appropriate.' },
+        { n: 'Stage 04', t: 'Litigate', d: 'Federal court action when other steps do not resolve it.' }
+      ],
+      remedies: [
+        { t: 'Injunctive relief', d: 'Court orders to stop the infringing use.' },
+        { t: 'Monetary damages', d: 'Lost profits, defendant’s profits, royalties where applicable.' },
+        { t: 'Costs and fees', d: 'In circumstances the law permits.' },
+        { t: 'Settlement terms', d: 'Negotiated payments and use restrictions.' }
+      ],
+      faqs: [
+        { q: 'How do I know if my trademark has been infringed?', a: 'The key question is likelihood of confusion. A review of the marks, the goods and the market is the first step. [Final wording subject to attorney review.]' },
+        { q: 'Do I need a registered trademark to enforce my rights?', a: 'Registration provides important advantages, but unregistered rights may also be protectable. The facts matter.' },
+        { q: 'Will a cease-and-desist letter be enough?', a: 'Sometimes. The right response depends on the dispute and the other party. No outcome is guaranteed.' },
+        { q: 'How long does infringement litigation take?', a: '[Placeholder — timing to be confirmed by the firm.]' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Damages and Compensation</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.dk .ey{color:#B6A584}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.dk .h2 em{color:#B6A584}
+.lead{font-size:17.5px;line-height:1.75;color:#4a4f55}
+.dk .lead{color:rgba(242,239,232,.78)}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.dk .t{color:rgba(242,239,232,.76)}
+.sf{font-family:'Cormorant Garamond',serif}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30;transition:all .25s}
+.btn:hover{background:#B6A584;color:#252A30;border-color:#B6A584}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="Damages" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="dark" crumb="Damages &amp; Compensation" eyebrow="Priority practice &middot; Monetary remedies" title="Pursuing the financial value of" title-em="your brand." lead="When a trademark is infringed, the injury is often financial. The firm builds the evidentiary and legal case for the monetary remedies the law may allow." hint-size="100%,560px"></dc-import>
+
+<!-- INTRO -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">01 &mdash; Overview</p>
+      <h2 class="h2" style="margin-top:20px">Infringement damages are <em>built, not assumed.</em></h2>
+    </div>
+    <div>
+      <p class="lead">Recovering money in a trademark case depends on proof: of infringement, of harm and of the amounts involved. Courts have discretion over the remedy, and the right measure depends on the facts.</p>
+      <p class="t" style="margin-top:20px">The firm treats the financial case as a core part of the litigation plan from the first evaluation, so that evidence is gathered, preserved and presented with recovery in mind.</p>
+      <div style="margin-top:32px;border-left:2px solid #B6A584;padding:6px 0 6px 22px;font-size:14px;line-height:1.7;color:#252A30"><strong>Important.</strong> Damages are never automatic or guaranteed. Every outcome depends on the facts, the evidence and the law.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REMEDIES -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+      <div><p class="ey">02 &mdash; Monetary Remedies</p><h2 class="h2" style="margin-top:20px;max-width:700px">The measures of <em>recovery.</em></h2></div>
+      <p class="t" style="max-width:380px;font-size:13px">Descriptions are general overviews, not legal advice. Availability depends on the claim and the court.</p>
+    </div>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2px;background:rgba(37,42,48,.2)">
+      <sc-for list="{{remedies}}" as="r" hint-placeholder-count="4">
+        <div style="background:#F2EFE8;padding:40px 34px 36px">
+          <p class="sf" style="font-size:72px;line-height:.9;font-style:italic;color:#B6A584">{{r.n}}</p>
+          <h3 class="sf" style="font-size:34px;font-weight:500;line-height:1.05;margin-top:28px">{{r.t}}</h3>
+          <p class="t" style="margin-top:14px;font-size:14.5px">{{r.d}}</p>
+          <p class="ey" style="margin-top:24px;font-size:10.5px">Typically requires</p>
+          <p class="t" style="margin-top:8px;font-size:14px">{{r.need}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- EVIDENCE -->
+<section class="sec dk" style="background:#252A30;color:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">03 &mdash; Evidence &amp; Financial Documentation</p>
+      <h2 class="h2" style="margin-top:20px">The record that <em>supports the number.</em></h2>
+      <p class="lead" style="margin-top:28px">Financial claims are only as strong as their proof. Early in the matter, the firm identifies what should be preserved, requested and analyzed.</p>
+    </div>
+    <ul style="list-style:none">
+      <sc-for list="{{evidence}}" as="e" hint-placeholder-count="6">
+        <li style="display:grid;grid-template-columns:44px 1fr;gap:10px;padding:22px 0;border-top:1px solid rgba(182,165,132,.3)">
+          <span class="sf" style="font-style:italic;font-size:22px;color:#B6A584">{{e.n}}</span>
+          <div><h3 class="sf" style="font-size:26px;font-weight:500;line-height:1.1">{{e.t}}</h3><p class="t" style="margin-top:6px;font-size:14px">{{e.d}}</p></div>
+        </li>
+      </sc-for>
+    </ul>
+  </div>
+</section>
+
+<!-- STRATEGY / SETTLEMENT -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w">
+    <p class="ey">04 &mdash; Litigation Strategy &amp; Settlement</p>
+    <h2 class="h2" style="margin-top:20px;max-width:780px">Two paths to recovery, <em>planned together.</em></h2>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:48px">
+      <div style="border-top:3px solid #252A30;padding-top:28px">
+        <h3 class="sf" style="font-size:38px;font-weight:500">Litigating to judgment</h3>
+        <p class="t" style="margin-top:14px">Trial preparation drives the strongest settlement leverage. Discovery targets the defendant&rsquo;s sales, revenues and conduct, and expert analysis translates that record into a defensible figure.</p>
+      </div>
+      <div style="border-top:3px solid #B6A584;padding-top:28px">
+        <h3 class="sf" style="font-size:38px;font-weight:500">Settlement considerations</h3>
+        <p class="t" style="margin-top:14px">Many disputes resolve before trial. The firm weighs the amount, the certainty, ongoing use of the mark and the cost of continued litigation, so a client can decide with full information.</p>
+      </div>
+    </div>
+    <div style="margin-top:72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border:1px solid rgba(37,42,48,.2)">
+      <sc-for list="{{flow}}" as="f" hint-placeholder-count="4">
+        <div style="padding:28px 24px;border-right:1px solid rgba(37,42,48,.14)">
+          <p class="ey" style="font-size:11px">{{f.n}}</p>
+          <p class="sf" style="font-size:26px;font-weight:500;line-height:1.15;margin-top:12px">{{f.t}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- FIGURE -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 96px;align-items:center">
+    <div>
+      <p class="ey">Reported recoveries</p>
+      <p class="sf" style="font-size:clamp(96px,13vw,190px);line-height:.9;font-weight:500;margin-top:18px">$15M+</p>
+      <span style="display:inline-block;margin-top:20px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #6F6040;color:#6F6040;padding:5px 9px">Client-reported &middot; pending verification</span>
+    </div>
+    <p class="t" style="font-size:14.5px">This figure is configurable and remains unpublished until the firm confirms it. The final label will state whether it represents court-awarded damages, settlements, collected recoveries, or a verified combination, with each category explained. Prior results do not guarantee a similar outcome.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div><p class="ey">05 &mdash; Frequently Asked</p><h2 class="h2" style="margin-top:20px;font-size:clamp(30px,3.6vw,52px)">Questions about <em>damages.</em></h2></div>
+    <div style="border-bottom:1px solid rgba(37,42,48,.2)">
+      <sc-for list="{{faqs}}" as="q" hint-placeholder-count="4">
+        <details style="border-top:1px solid rgba(37,42,48,.2);padding:22px 0">
+          <summary style="display:flex;justify-content:space-between;gap:20px;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:500;line-height:1.2"><span>{{q.q}}</span><span aria-hidden="true" style="color:#6F6040;font-size:26px;line-height:1">+</span></summary>
+          <p class="t" style="margin-top:14px;max-width:560px">{{q.a}}</p>
+        </details>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      remedies: [
+        { n: 'i.', t: 'Lost profits', d: 'Compensation for sales and revenue the brand owner lost because of the infringement.', need: 'Sales records, causation analysis and market evidence.' },
+        { n: 'ii.', t: 'Defendant’s profits', d: 'An accounting of the infringer’s gains, where legally recoverable.', need: 'Proof of the defendant’s sales; the defendant bears its deductions.' },
+        { n: 'iii.', t: 'Reasonable royalties', d: 'A license-style measure of what a fair royalty for the use would have been, where applicable.', need: 'Licensing history, industry rates and expert input.' },
+        { n: 'iv.', t: 'Other monetary relief', d: 'Additional remedies such as costs or fees, where the circumstances and the law allow.', need: 'A record that supports the specific remedy sought.' }
+      ],
+      evidence: [
+        { n: '01', t: 'Sales and revenue records', d: 'The brand owner’s own financial history before and after the infringement.' },
+        { n: '02', t: 'Defendant’s financials', d: 'Obtained through discovery and, where needed, third-party subpoenas.' },
+        { n: '03', t: 'Marketing and brand investment', d: 'Evidence of the value and reach of the mark.' },
+        { n: '04', t: 'Evidence of confusion', d: 'Customer communications, misdirected inquiries and market evidence.' },
+        { n: '05', t: 'Expert analysis', d: 'Damages experts who translate the record into a supportable figure.' },
+        { n: '06', t: 'Preservation', d: 'Litigation holds and early steps so key evidence is not lost.' }
+      ],
+      flow: [
+        { n: 'Step 01', t: 'Evaluate the harm' }, { n: 'Step 02', t: 'Preserve & gather evidence' },
+        { n: 'Step 03', t: 'Select the remedy theory' }, { n: 'Step 04', t: 'Litigate or settle' }
+      ],
+      faqs: [
+        { q: 'Are damages guaranteed if infringement is found?', a: 'No. A finding of infringement does not automatically result in a monetary award. The remedy depends on the evidence and the court’s discretion.' },
+        { q: 'Which type of damages applies to my case?', a: 'It depends on the facts. The firm reviews the harm and the available evidence to identify the measures that fit. [Final wording subject to attorney review.]' },
+        { q: 'How are damages proved?', a: 'Through financial records, discovery, witness testimony and, often, expert analysis.' },
+        { q: 'Can a damages claim settle?', a: 'Yes. Many matters resolve through negotiated payments, often combined with changes to the infringing use.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

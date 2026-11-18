@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.sec{padding:clamp(72px,9vw,128px) 0}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.dk .ey{color:#B6A584}
+.sf{font-family:'Cormorant Garamond',serif}
+.h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(46px,6.6vw,100px);line-height:.96;letter-spacing:-.022em}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(36px,4.6vw,68px);line-height:1.02;letter-spacing:-.015em}
+.h1 em,.h2 em{font-style:italic;color:#6F6040}
+.dk .h2 em,.dk .h1 em{color:#B6A584}
+.lead{font-size:18px;line-height:1.72;color:#4a4f55}
+.dk .lead{color:rgba(242,239,232,.78)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30;transition:all .25s}
+.btn:hover{background:#B6A584;color:#252A30;border-color:#B6A584}
+.btn.g{background:transparent;color:#252A30}
+.btn.g:hover{background:#252A30;color:#F2EFE8;border-color:#252A30}
+.btn.c{background:#B6A584;color:#252A30;border-color:#B6A584}
+.btn.c:hover{background:#F2EFE8;border-color:#F2EFE8}
+.card{background:#F2EFE8;transition:background .3s,color .3s;text-decoration:none;color:#252A30}
+.card .mut{color:#4a4f55;transition:color .3s}
+.card:hover{background:#252A30;color:#F2EFE8}
+.card:hover .mut{color:rgba(242,239,232,.78)}
+.card:hover .nm{color:#B6A584}
+.ph{background:repeating-linear-gradient(135deg,#E8E6E1 0 10px,#EEEBE4 10px 20px);color:#4a4f55;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:20px}
+.chip{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid currentColor;padding:5px 9px}
+a.lnk{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #B6A584;padding-bottom:6px}
+a.lnk:hover{border-color:#252A30}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="" hint-size="100%,160px"></dc-import>
+
+<!-- HERO -->
+<section style="background:#F2EFE8;overflow:hidden">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px 72px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(64px,8vw,112px)">
+    <div>
+      <p class="ey" style="display:flex;align-items:center;gap:14px"><span style="width:44px;height:1px;background:#B6A584;display:inline-block"></span>Trademark &amp; IP litigation &middot; Los Angeles</p>
+      <h1 class="h1" style="margin-top:28px">Protecting Intellectual Property. <em>Enforcing Your Rights.</em> Pursuing What Matters.</h1>
+      <p class="lead" style="margin-top:32px;max-width:540px">Strategic intellectual property representation for businesses and brand owners navigating trademark disputes, TTAB proceedings, infringement matters, and financial remedies.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px">
+        <a class="btn" href="Contact.dc.html">Request a Consultation <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn g" href="Practice.dc.html">Explore Practice Areas</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:56px;padding-top:28px;border-top:1px solid rgba(37,42,48,.16);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4a4f55">
+        <span>TTAB Proceedings</span><span>Infringement Litigation</span><span>Damages &amp; Recovery</span>
+      </div>
+    </div>
+    <div style="position:relative;max-width:500px;width:100%;justify-self:center;padding-bottom:36px">
+      <div style="position:relative;height:clamp(460px,52vw,640px);background:#252A30;border-radius:250px 250px 0 0;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center">
+        <div aria-hidden="true" style="position:absolute;inset:22px;border:1px solid rgba(182,165,132,.5);border-radius:230px 230px 0 0"></div>
+        <div aria-hidden="true" style="position:absolute;inset:48px;border:1px solid rgba(182,165,132,.32);border-radius:206px 206px 0 0"></div>
+        <div aria-hidden="true" style="position:absolute;inset:74px;border:1px solid rgba(182,165,132,.18);border-radius:182px 182px 0 0"></div>
+        <span class="sf" aria-hidden="true" style="position:relative;font-size:clamp(150px,18vw,230px);line-height:1;color:#B6A584;font-weight:400;font-style:italic">&reg;</span>
+        <p class="sf" style="position:relative;font-size:26px;font-style:italic;color:#F2EFE8;margin-top:6px">Registered. Defended. Enforced.</p>
+        <p style="position:absolute;bottom:34px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:rgba(242,239,232,.7);font-weight:700">Photography placeholder &middot; brand-owner portrait</p>
+      </div>
+      <div style="position:absolute;left:-28px;bottom:0;width:250px;background:#F2EFE8;border:1px solid rgba(37,42,48,.2);padding:20px 22px;box-shadow:0 20px 40px -24px rgba(37,42,48,.4)">
+        <p class="ey" style="font-size:10px">TTAB proceeding &middot; stages</p>
+        <ol style="margin:12px 0 0;padding:0;list-style:none;font-size:13px;line-height:1.9;color:#252A30;font-weight:500">
+          <li>01 &nbsp;Pleadings</li><li>02 &nbsp;Discovery</li><li>03 &nbsp;Trial &amp; briefing</li><li>04 &nbsp;Decision</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE STRIP -->
+<section class="dk" style="background:#252A30;color:#F2EFE8;border-top:1px solid rgba(182,165,132,.4)">
+  <div class="w" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;padding-top:22px;padding-bottom:22px;font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic">
+    <span>Opposition</span><span style="color:#B6A584">&#9670;</span><span>Cancellation</span><span style="color:#B6A584">&#9670;</span><span>Infringement</span><span style="color:#B6A584">&#9670;</span><span>Damages</span><span style="color:#B6A584">&#9670;</span><span>Enforcement</span><span style="color:#B6A584">&#9670;</span><span>Registration</span>
+  </div>
+</section>
+
+<!-- FIRM INTRO -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 80px">
+    <div>
+      <p class="ey">01 &mdash; The Firm</p>
+      <p class="sf" aria-hidden="true" style="font-size:clamp(120px,16vw,220px);line-height:.85;font-weight:500;color:transparent;-webkit-text-stroke:1px #B6A584;margin-top:24px">2012</p>
+      <p style="margin-top:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#4a4f55">Established &middot; Los Angeles, California</p>
+    </div>
+    <div style="grid-column:span 2;min-width:min(100%,320px)">
+      <h2 class="h2" style="font-size:clamp(30px,3.4vw,50px);line-height:1.14">A boutique practice built around one conviction: a brand is an asset worth <em>defending with precision.</em></h2>
+      <p class="lead" style="margin-top:32px;max-width:640px">James Andrew Smith &amp; Associates represents businesses, startups, e-commerce brands and international companies in trademark disputes before the USPTO Trademark Trial and Appeal Board and in infringement matters where financial remedies are at stake.</p>
+      <p style="margin-top:36px"><a class="lnk" href="About.dc.html">About the firm &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE AREAS -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+      <div><p class="ey">02 &mdash; Practice Areas</p><h2 class="h2" style="margin-top:20px;max-width:680px">Focused on the disputes that <em>define a brand.</em></h2></div>
+      <a class="lnk" href="Practice.dc.html">All practice areas &rarr;</a>
+    </div>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1px;background:rgba(37,42,48,.2);border:1px solid rgba(37,42,48,.2)">
+      <sc-for list="{{areas}}" as="a" hint-placeholder-count="8">
+        <a class="card" href="{{a.href}}" style="padding:32px 28px 28px;min-height:280px;display:flex;flex-direction:column">
+          <span class="nm sf" style="font-size:20px;font-style:italic;color:#6F6040">{{a.n}}</span>
+          <h3 class="sf" style="font-size:30px;font-weight:500;line-height:1.08;margin-top:28px">{{a.t}}</h3>
+          <p class="mut" style="font-size:14px;line-height:1.65;margin-top:14px;flex:1">{{a.d}}</p>
+          <span aria-hidden="true" style="margin-top:20px;font-size:20px">&rarr;</span>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- TTAB -->
+<section class="sec dk" style="background:#252A30;color:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px 96px">
+    <div>
+      <p class="ey">03 &mdash; TTAB Expertise</p>
+      <h2 class="h2" style="margin-top:20px">Where trademark registrations are <em>won, challenged and lost.</em></h2>
+      <p class="lead" style="margin-top:28px">The Trademark Trial and Appeal Board decides who may register a mark. Oppositions and cancellations are litigated on a record: pleadings, discovery, testimony and briefs. The firm handles each stage with a litigator&rsquo;s discipline.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px"><a class="btn c" href="TTAB.dc.html">TTAB Representation &rarr;</a></div>
+    </div>
+    <div style="position:relative;padding-left:36px">
+      <div aria-hidden="true" style="position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:rgba(182,165,132,.5)"></div>
+      <sc-for list="{{stages}}" as="s" hint-placeholder-count="5">
+        <div style="position:relative;padding-bottom:30px">
+          <span aria-hidden="true" style="position:absolute;left:-36px;top:6px;width:15px;height:15px;border:1px solid #B6A584;background:#252A30;transform:rotate(45deg)"></span>
+          <h3 class="sf" style="font-size:28px;font-weight:500;line-height:1.1">{{s.t}}</h3>
+          <p style="font-size:14.5px;line-height:1.65;color:rgba(242,239,232,.74);margin-top:6px;max-width:460px">{{s.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- INFRINGEMENT -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px 96px;align-items:center">
+    <div class="ph" style="height:clamp(420px,46vw,600px);border-radius:240px 240px 0 0;max-width:460px;width:100%;justify-self:center">Image placeholder<br>Editorial photograph &mdash; brand &amp; product</div>
+    <div>
+      <p class="ey">04 &mdash; Infringement &amp; Litigation</p>
+      <h2 class="h2" style="margin-top:20px">When someone trades on <em>your name.</em></h2>
+      <p class="lead" style="margin-top:28px">Unauthorized use, counterfeit goods, look-alike branding and online brand misuse erode what you have built. The firm evaluates the evidence, matches the response to the dispute and litigates when negotiation will not do.</p>
+      <ul style="list-style:none;margin-top:32px;border-top:1px solid rgba(37,42,48,.18)">
+        <sc-for list="{{infr}}" as="i" hint-placeholder-count="4">
+          <li style="display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid rgba(37,42,48,.18);font-size:15px;font-weight:600"><span>{{i.t}}</span><span class="sf" style="font-style:italic;color:#6F6040;font-size:18px;font-weight:500">{{i.n}}</span></li>
+        </sc-for>
+      </ul>
+      <p style="margin-top:36px"><a class="lnk" href="Infringement.dc.html">Trademark infringement &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- DAMAGES -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 96px;align-items:end">
+      <div><p class="ey">05 &mdash; Damages &amp; Compensation</p><h2 class="h2" style="margin-top:20px">Remedies that reflect the <em>value of the brand.</em></h2></div>
+      <p class="lead">Winning the finding is half the work. The firm builds the financial case from the first filing &mdash; evidence, expert input and strategy &mdash; to pursue the monetary remedies the law may allow.</p>
+    </div>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px">
+      <sc-for list="{{remedies}}" as="r" hint-placeholder-count="4">
+        <div style="background:#F2EFE8;padding:32px 28px;border-top:3px solid #B6A584">
+          <p class="sf" style="font-size:44px;line-height:1;font-style:italic;color:#6F6040">{{r.n}}</p>
+          <h3 class="sf" style="font-size:28px;font-weight:500;line-height:1.1;margin-top:24px">{{r.t}}</h3>
+          <p style="font-size:14.5px;line-height:1.65;color:#4a4f55;margin-top:12px">{{r.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px">
+      <p style="font-size:13px;line-height:1.6;color:#4a4f55;max-width:560px">Monetary relief depends on the facts, the evidence and the law. It is never automatic and no outcome is guaranteed.</p>
+      <a class="btn" href="Damages.dc.html">Damages &amp; Compensation &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="sec dk" style="background:#252A30;color:#F2EFE8;position:relative;overflow:hidden">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
+      <div><p class="ey">06 &mdash; Firm Experience</p><h2 class="h2" style="margin-top:20px;max-width:640px">A record built <em>one proceeding at a time.</em></h2></div>
+      <span class="chip" style="color:#B6A584">Client-reported &middot; pending verification</span>
+    </div>
+    <div style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));border-top:1px solid rgba(182,165,132,.4)">
+      <sc-for list="{{stats}}" as="s" hint-placeholder-count="4">
+        <div style="padding:36px 28px 12px 0;border-right:1px solid rgba(182,165,132,.2);padding-left:28px">
+          <p class="sf" style="font-size:clamp(64px,7vw,104px);line-height:.95;font-weight:500">{{s.v}}</p>
+          <p style="margin-top:20px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#B6A584">{{s.l}}</p>
+          <p style="margin-top:8px;font-size:13.5px;line-height:1.6;color:rgba(242,239,232,.72)">{{s.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+    <p style="margin-top:40px;font-size:12.5px;line-height:1.7;color:rgba(242,239,232,.7);max-width:720px">Design note: figures are configurable and remain unpublished until approved by the firm. The recovery figure will be labelled as court-awarded damages, settlements, collected recoveries, or a verified combination. Past results do not guarantee future outcomes.</p>
+  </div>
+</section>
+
+<!-- ATTORNEYS -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+      <div><p class="ey">07 &mdash; Attorneys</p><h2 class="h2" style="margin-top:20px;max-width:640px">The people <em>behind the practice.</em></h2></div>
+      <a class="lnk" href="Attorneys.dc.html">Meet the team &rarr;</a>
+    </div>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px">
+      <sc-for list="{{people}}" as="p" hint-placeholder-count="3">
+        <a href="Attorneys.dc.html" style="text-decoration:none;display:block">
+          <div class="ph" style="height:400px;border-radius:200px 200px 0 0;max-width:300px">Portrait placeholder<br>{{p.ph}}</div>
+          <h3 class="sf" style="font-size:32px;font-weight:500;margin-top:24px;line-height:1.05">{{p.n}}</h3>
+          <p style="font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6F6040;margin-top:10px">{{p.r}}</p>
+          <p style="font-size:14px;color:#4a4f55;margin-top:10px;line-height:1.6">[Biography pending client approval]</p>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:56px 96px">
+    <div><p class="ey">08 &mdash; Why the Firm</p><h2 class="h2" style="margin-top:20px">A specialist&rsquo;s <em>focus,</em> a litigator&rsquo;s resolve.</h2></div>
+    <div style="grid-column:span 2;min-width:min(100%,320px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 48px">
+      <sc-for list="{{why}}" as="w" hint-placeholder-count="4">
+        <div style="padding:28px 0;border-top:1px solid rgba(37,42,48,.25)">
+          <h3 class="sf" style="font-size:28px;font-weight:500;line-height:1.1"><span style="font-style:italic;color:#6F6040;font-size:20px;margin-right:12px">{{w.n}}</span>{{w.t}}</h3>
+          <p style="font-size:14.5px;line-height:1.7;color:#4a4f55;margin-top:12px">{{w.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+      <div><p class="ey">09 &mdash; Legal Insights</p><h2 class="h2" style="margin-top:20px">Perspective on <em>trademark law.</em></h2></div>
+      <a class="lnk" href="Insights.dc.html">All insights &rarr;</a>
+    </div>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px">
+      <sc-for list="{{articles}}" as="a" hint-placeholder-count="3">
+        <a href="Article.dc.html" style="text-decoration:none;display:block;border-top:1px solid rgba(37,42,48,.3);padding-top:24px">
+          <div class="ph" style="height:200px">Article image</div>
+          <p class="ey" style="margin-top:24px;font-size:11px">{{a.c}}</p>
+          <h3 class="sf" style="font-size:30px;font-weight:500;line-height:1.1;margin-top:12px">{{a.t}}</h3>
+          <p style="font-size:12px;color:#4a4f55;margin-top:14px;letter-spacing:.04em">Sample headline &middot; [Date] &middot; [Author]</p>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      areas: [
+        { n: '01', t: 'TTAB Opposition', d: 'Challenging a pending application before the Trademark Trial and Appeal Board.', href: 'TTAB.dc.html' },
+        { n: '02', t: 'TTAB Cancellation', d: 'Seeking cancellation of an existing registration that stands in your way.', href: 'TTAB.dc.html' },
+        { n: '03', t: 'Infringement Litigation', d: 'Federal court enforcement against unauthorized and confusing use.', href: 'Infringement.dc.html' },
+        { n: '04', t: 'Damages & Recovery', d: 'Pursuing lost profits, defendant’s profits, royalties and other relief.', href: 'Damages.dc.html' },
+        { n: '05', t: 'Enforcement & Protection', d: 'Demand letters, takedowns and strategies that stop misuse early.', href: 'Practice.dc.html' },
+        { n: '06', t: 'Registration & Prosecution', d: 'Clearing, filing and prosecuting marks built to withstand challenge.', href: 'Practice.dc.html' },
+        { n: '07', t: 'IP Litigation', d: 'Representation in broader intellectual property disputes.', href: 'Practice.dc.html' },
+        { n: '08', t: 'Brand Protection', d: 'Ongoing watching and portfolio strategy for brand owners.', href: 'Practice.dc.html' }
+      ],
+      stages: [
+        { t: 'Pleadings', d: 'A notice of opposition or petition to cancel frames the grounds; the answer frames the defense.' },
+        { t: 'Discovery', d: 'Written requests, document production and depositions build the evidentiary record.' },
+        { t: 'Trial', d: 'Testimony and evidence are submitted during assigned trial periods.' },
+        { t: 'Briefing & Hearing', d: 'Final briefs and, if requested, oral argument before the Board.' },
+        { t: 'Decision', d: 'The Board rules on registrability; the record carries any appeal.' }
+      ],
+      infr: [
+        { t: 'Unauthorized trademark use', n: 'i' }, { t: 'Counterfeit and look-alike goods', n: 'ii' },
+        { t: 'Online and marketplace brand misuse', n: 'iii' }, { t: 'Cease-and-desist to federal litigation', n: 'iv' }
+      ],
+      remedies: [
+        { n: 'i.', t: 'Lost profits', d: 'Revenue the brand owner lost because of the infringing conduct.' },
+        { n: 'ii.', t: 'Defendant’s profits', d: 'The infringer’s gains, where legally recoverable.' },
+        { n: 'iii.', t: 'Reasonable royalties', d: 'A license-style measure where the circumstances support it.' },
+        { n: 'iv.', t: 'Other monetary relief', d: 'Additional remedies the facts and the law may allow.' }
+      ],
+      stats: [
+        { v: '100+', l: 'TTAB proceedings', d: 'Total proceedings handled before the Board.' },
+        { v: '40+', l: 'Oppositions', d: 'Successful opposition proceedings.' },
+        { v: '80+', l: 'Cases won in court', d: 'Litigation experience across infringement matters.' },
+        { v: '$15M+', l: 'Recoveries', d: '[Category to be confirmed: awarded, settled or collected]' }
+      ],
+      people: [
+        { n: 'James Andrew Smith', r: 'Founding Attorney (to confirm)', ph: 'Founding attorney' },
+        { n: 'Samuel D. Sazer', r: 'Managing Attorney (to confirm)', ph: 'Managing attorney' },
+        { n: '[Attorney name pending]', r: '[Position pending]', ph: 'Third attorney' }
+      ],
+      why: [
+        { n: '01', t: 'Specialized focus', d: 'Trademark and IP disputes are the practice, not a side line.' },
+        { n: '02', t: 'TTAB fluency', d: 'Procedure, evidence and briefing handled with Board practice in mind.' },
+        { n: '03', t: 'Litigation readiness', d: 'Every matter is prepared as though it will be tried.' },
+        { n: '04', t: 'Remedy-minded strategy', d: 'Financial recovery is considered from day one, not as an afterthought.' }
+      ],
+      articles: [
+        { c: 'TTAB Updates', t: 'What the TTAB decides — and when a dispute belongs there' },
+        { c: 'Damages', t: 'How courts approach profits and royalties in trademark cases' },
+        { c: 'Trademark Law', t: 'Opposition or cancellation: choosing the right path' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

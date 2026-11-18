@@ -1,0 +1,13 @@
+# Client brief (not code) — keep out of the public repo
+docs/
+
+# Dependencies / build output
+node_modules/
+.next/
+out/
+
+# Local env and OS files
+.env*.local
+.DS_Store
+Thumbs.db
+*.tsbuildinfo

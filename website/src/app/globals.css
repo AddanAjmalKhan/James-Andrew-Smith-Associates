@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-ivory font-sans text-charcoal antialiased;
+    /* Cormorant defaults to old-style figures ("100+" reads as "Ioo+"); use lining figures. */
+    font-variant-numeric: lining-nums;
+    font-feature-settings: "lnum" 1;
+    overflow-x: clip;
+  }
+  h1, h2, h3, h4 { @apply font-serif; }
+  ::selection { background: #B6A584; color: #252A30; }
+  :focus-visible { outline: 2px solid #6F6040; outline-offset: 3px; }
+  .dark-surface :focus-visible { outline-color: #B6A584; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  /* One container for header, footer and every section so all edges line up. */
+  .container-page { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12; }
+  .section-y { @apply py-16 md:py-20 lg:py-24; }
+  .prose-body { @apply text-[15px] leading-[1.75] text-ink; }
+  .dark-surface .prose-body { @apply text-ivory/75; }
+  .lead { @apply text-[17.5px] leading-[1.75] text-ink; }
+  .dark-surface .lead { @apply text-ivory/80; }
+}

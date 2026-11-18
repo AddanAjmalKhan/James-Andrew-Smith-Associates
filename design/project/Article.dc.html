@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Article template</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.sf{font-family:'Cormorant Garamond',serif}
+.body p{font-size:18px;line-height:1.85;color:#2f343a;margin-top:24px}
+.body h2{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:500;line-height:1.1;margin-top:48px}
+.ph{background:repeating-linear-gradient(135deg,#E8E6E1 0 10px,#EEEBE4 10px 20px);color:#4a4f55;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:20px}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="Insights" hint-size="100%,160px"></dc-import>
+<article>
+  <header class="w" style="padding-top:clamp(40px,5vw,72px);padding-bottom:48px">
+    <p style="font-size:12px;letter-spacing:.08em;color:#4a4f55"><a href="Main.dc.html" style="text-decoration:none">Home</a> / <a href="Insights.dc.html" style="text-decoration:none">Insights</a> / TTAB Updates</p>
+    <p class="ey" style="margin-top:48px">TTAB Updates</p>
+    <h1 class="sf" style="font-weight:500;font-size:clamp(40px,5.6vw,84px);line-height:1;letter-spacing:-.02em;margin-top:20px;max-width:960px">[Article headline placeholder: what the TTAB decides &mdash; and <em style="color:#6F6040">when a dispute belongs there</em>]</h1>
+    <p style="margin-top:28px;font-size:13px;letter-spacing:.06em;color:#4a4f55">[Author] &middot; [Publication date] &middot; [X] min read</p>
+  </header>
+  <div class="w">
+    <div class="ph" style="height:clamp(260px,34vw,480px)">Featured image placeholder</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px 72px;padding:64px 0 96px">
+      <aside style="align-self:start;border-top:1px solid rgba(37,42,48,.3);padding-top:20px">
+        <p class="ey" style="font-size:11px">In this article</p>
+        <ol style="margin:16px 0 0;padding:0;list-style:none;font-size:14px;line-height:2.1;color:#4a4f55"><li>01 &nbsp;Placeholder section</li><li>02 &nbsp;Placeholder section</li><li>03 &nbsp;Placeholder section</li></ol>
+        <p class="ey" style="font-size:11px;margin-top:32px">Share</p>
+        <p style="margin-top:10px;font-size:14px;color:#4a4f55">LinkedIn &middot; Email &middot; Copy link</p>
+      </aside>
+      <div class="body" style="grid-column:span 2;min-width:min(100%,300px);max-width:720px">
+        <p style="margin-top:0;font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.4;color:#252A30">[Standfirst placeholder. A one- or two-sentence summary of the article.]</p>
+        <p>[Body copy placeholder. Article text to be written and reviewed by the firm&rsquo;s attorneys before publication.]</p>
+        <h2>[Section heading]</h2>
+        <p>[Body copy placeholder.]</p>
+        <blockquote style="margin:40px 0 0;padding:6px 0 6px 28px;border-left:2px solid #B6A584;font-family:'Cormorant Garamond',serif;font-size:32px;font-style:italic;line-height:1.3">[Pull quote placeholder]</blockquote>
+        <p>[Body copy placeholder.]</p>
+        <div style="margin-top:56px;padding:28px;background:#E8E6E1;font-size:13px;line-height:1.7;color:#4a4f55">This article is for general information only and is not legal advice. Reading it does not create an attorney-client relationship.</div>
+        <div style="margin-top:56px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;border-top:1px solid rgba(37,42,48,.25);padding-top:28px">
+          <span class="sf" style="font-size:26px">Related: Opposition or cancellation?</span>
+          <a href="Contact.dc.html" style="display:inline-flex;padding:16px 26px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Request a Consultation &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

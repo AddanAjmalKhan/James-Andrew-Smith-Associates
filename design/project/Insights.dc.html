@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Insights</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.sf{font-family:'Cormorant Garamond',serif}
+.ph{background:repeating-linear-gradient(135deg,#E8E6E1 0 10px,#EEEBE4 10px 20px);color:#4a4f55;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:20px}
+.cat{display:inline-block;padding:12px 18px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(37,42,48,.3);text-decoration:none;color:#252A30;background:transparent}
+.cat.on{background:#252A30;color:#F2EFE8;border-color:#252A30}
+.art{display:block;text-decoration:none;border-top:1px solid rgba(37,42,48,.3);padding-top:24px}
+.art:hover h3{color:#6F6040}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="Insights" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="light" crumb="Insights" eyebrow="Legal Insights" title="Perspective on trademark law," title-em="plainly put." lead="Articles on TTAB practice, USPTO developments, infringement, litigation and damages. All headlines below are sample placeholders." hint-size="100%,560px"></dc-import>
+
+<section style="background:#F2EFE8;padding:0 0 clamp(72px,9vw,120px)">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;gap:20px 32px;justify-content:space-between;align-items:center;padding-bottom:36px;border-bottom:1px solid rgba(37,42,48,.25)">
+      <nav aria-label="Categories" style="display:flex;flex-wrap:wrap;gap:10px">
+        <sc-for list="{{cats}}" as="c" hint-placeholder-count="7">
+          <a class="{{c.cls}}" href="Insights.dc.html">{{c.t}}</a>
+        </sc-for>
+      </nav>
+      <form role="search" style="display:flex;border:1px solid rgba(37,42,48,.35);min-width:min(100%,300px)">
+        <label for="s" style="position:absolute;left:-9999px">Search insights</label>
+        <input id="s" type="search" placeholder="Search insights" style="flex:1;border:0;background:transparent;padding:14px 16px;font:500 14px Manrope,sans-serif;color:#252A30;outline:none;min-width:0">
+        <button type="button" aria-label="Search" style="border:0;background:#252A30;color:#F2EFE8;width:52px;font-size:16px;cursor:pointer">&rarr;</button>
+      </form>
+    </div>
+
+    <a href="Article.dc.html" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 64px;text-decoration:none;padding:56px 0;border-bottom:1px solid rgba(37,42,48,.25);align-items:center">
+      <div class="ph" style="height:clamp(280px,30vw,400px)">Featured article image</div>
+      <div>
+        <p class="ey">Featured &middot; TTAB Updates</p>
+        <h2 class="h2" style="margin-top:18px;font-size:clamp(32px,3.6vw,52px)">What the TTAB decides &mdash; and <em>when a dispute belongs there</em></h2>
+        <p class="t" style="margin-top:20px;max-width:520px">[Excerpt placeholder. Article copy to be written and approved by the firm.]</p>
+        <p style="margin-top:22px;font-size:12px;letter-spacing:.06em;color:#4a4f55">[Date] &middot; [Author] &middot; [X] min read</p>
+      </div>
+    </a>
+
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:56px 40px">
+      <sc-for list="{{articles}}" as="a" hint-placeholder-count="6">
+        <a class="art" href="Article.dc.html">
+          <div class="ph" style="height:200px">Article image</div>
+          <p class="ey" style="margin-top:22px;font-size:11px">{{a.c}}</p>
+          <h3 class="sf" style="font-size:30px;font-weight:500;line-height:1.1;margin-top:12px">{{a.t}}</h3>
+          <p style="font-size:12px;color:#4a4f55;margin-top:14px;letter-spacing:.04em">Sample headline &middot; [Date] &middot; [Author]</p>
+        </a>
+      </sc-for>
+    </div>
+    <div style="margin-top:64px;display:flex;justify-content:center;gap:10px;font-size:14px;font-weight:700">
+      <span style="padding:12px 18px;background:#252A30;color:#F2EFE8">1</span><span style="padding:12px 18px;border:1px solid rgba(37,42,48,.3)">2</span><span style="padding:12px 18px;border:1px solid rgba(37,42,48,.3)">3</span>
+    </div>
+  </div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const names = ['All', 'TTAB Updates', 'Trademark Law', 'USPTO Developments', 'Infringement', 'IP Litigation', 'Damages'];
+    return {
+      cats: names.map((t, i) => ({ t, cls: i === 0 ? 'cat on' : 'cat' })),
+      articles: [
+        { c: 'Damages', t: 'How courts approach profits and royalties in trademark cases' },
+        { c: 'Trademark Law', t: 'Opposition or cancellation: choosing the right path' },
+        { c: 'USPTO Developments', t: 'Recent USPTO changes brand owners should know' },
+        { c: 'Infringement', t: 'Spotting brand misuse before it spreads' },
+        { c: 'IP Litigation', t: 'Preparing a trademark case for trial' },
+        { c: 'TTAB Updates', t: 'Discovery at the Board: what to expect' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TTAB Representation</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.dk .ey{color:#B6A584}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.dk .h2 em{color:#B6A584}
+.lead{font-size:17.5px;line-height:1.75;color:#4a4f55}
+.dk .lead{color:rgba(242,239,232,.78)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30;transition:all .25s}
+.btn:hover{background:#B6A584;color:#252A30;border-color:#B6A584}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.dk .t{color:rgba(242,239,232,.76)}
+.sf{font-family:'Cormorant Garamond',serif}
+a.lnk{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #B6A584;padding-bottom:6px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="TTAB" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="dark" crumb="TTAB Representation" eyebrow="Priority practice &middot; USPTO Trademark Trial and Appeal Board" title="Trademark disputes decided" title-em="on the record." lead="Representation in TTAB opposition and cancellation proceedings: the pleadings, the discovery, the evidence and the briefs that decide who holds the registration." hint-size="100%,560px"></dc-import>
+
+<!-- WHAT IS TTAB -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">01 &mdash; The Board</p>
+      <h2 class="h2" style="margin-top:20px">What is the USPTO <em>Trademark Trial and Appeal Board?</em></h2>
+      <p class="lead" style="margin-top:28px">The TTAB is the administrative tribunal within the United States Patent and Trademark Office that hears disputes over the registration of trademarks. It decides whether a mark may be registered, or whether an existing registration should be cancelled.</p>
+      <p class="t" style="margin-top:20px">It does not award damages or issue injunctions; those belong to the courts. But a TTAB decision can determine who may register and use a mark, and it can shape later litigation.</p>
+    </div>
+    <div style="border:1px solid rgba(37,42,48,.2);align-self:start">
+      <sc-for list="{{facts}}" as="f" hint-placeholder-count="4">
+        <div style="display:flex;justify-content:space-between;gap:20px;padding:22px 26px;border-bottom:1px solid rgba(37,42,48,.14)">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#6F6040;flex:0 0 36%">{{f.k}}</span>
+          <span style="font-size:15px;line-height:1.6;flex:1">{{f.v}}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- OPPOSITION VS CANCELLATION -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w">
+    <p class="ey">02 &mdash; Two Proceedings</p>
+    <h2 class="h2" style="margin-top:20px;max-width:760px">Opposition or cancellation: <em>the right moment to act.</em></h2>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:2px;background:rgba(37,42,48,.18)">
+      <sc-for list="{{procs}}" as="p" hint-placeholder-count="2">
+        <div style="background:#F2EFE8;padding:clamp(32px,4vw,56px)">
+          <p class="sf" style="font-size:20px;font-style:italic;color:#6F6040">{{p.n}}</p>
+          <h3 class="sf" style="font-size:40px;font-weight:500;line-height:1.05;margin-top:16px">{{p.t}}</h3>
+          <p class="lead" style="margin-top:20px;font-size:16px">{{p.d}}</p>
+          <p class="ey" style="margin-top:32px;font-size:11px">Common situations</p>
+          <ul style="list-style:none;margin-top:14px">
+            <sc-for list="{{p.items}}" as="i" hint-placeholder-count="3">
+              <li class="t" style="padding:12px 0;border-top:1px solid rgba(37,42,48,.14)">{{i}}</li>
+            </sc-for>
+          </ul>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- GROUNDS -->
+<section class="sec dk" style="background:#252A30;color:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">03 &mdash; Grounds</p>
+      <h2 class="h2" style="margin-top:20px">Grounds for opposition <em>and cancellation.</em></h2>
+      <p class="lead" style="margin-top:28px">A claim must rest on a recognized legal ground and be proved on the evidence. The grounds below are commonly pleaded; availability depends on the facts and the timing.</p>
+      <p style="margin-top:28px;font-size:12px;line-height:1.7;color:rgba(242,239,232,.7)">Illustrative list &mdash; content subject to review by the firm&rsquo;s attorneys.</p>
+    </div>
+    <div>
+      <sc-for list="{{grounds}}" as="g" hint-placeholder-count="6">
+        <div style="display:grid;grid-template-columns:48px 1fr;gap:12px;padding:24px 0;border-top:1px solid rgba(182,165,132,.3)">
+          <span class="sf" style="font-size:22px;font-style:italic;color:#B6A584">{{g.n}}</span>
+          <div><h3 class="sf" style="font-size:27px;font-weight:500;line-height:1.1">{{g.t}}</h3><p class="t" style="margin-top:8px;font-size:14.5px">{{g.d}}</p></div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- PROCEDURE -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w">
+    <p class="ey">04 &mdash; Procedure</p>
+    <h2 class="h2" style="margin-top:20px;max-width:820px">From pleading to decision: <em>discovery, evidence, briefing, hearing.</em></h2>
+    <div style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;border-top:1px solid rgba(37,42,48,.3)">
+      <sc-for list="{{steps}}" as="s" hint-placeholder-count="6">
+        <div style="padding:28px 24px 8px 0;position:relative">
+          <span aria-hidden="true" style="position:absolute;top:-6px;left:0;width:11px;height:11px;background:#F2EFE8;border:1px solid #6F6040;transform:rotate(45deg)"></span>
+          <p class="sf" style="font-size:52px;line-height:1;font-style:italic;color:#B6A584;margin-top:10px">{{s.n}}</p>
+          <h3 class="sf" style="font-size:27px;font-weight:500;line-height:1.1;margin-top:16px">{{s.t}}</h3>
+          <p class="t" style="margin-top:12px;font-size:14px">{{s.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY -->
+<section class="sec" style="background:#E8E6E1">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px 96px;align-items:center">
+    <div style="max-width:440px;width:100%;height:clamp(400px,42vw,560px);background:repeating-linear-gradient(135deg,#DDD9D0 0 10px,#E4E1D9 10px 20px);border-radius:220px 220px 0 0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4a4f55;padding:24px">Image placeholder<br>Documents &amp; evidence, editorial</div>
+    <div>
+      <p class="ey">05 &mdash; Representation &amp; Strategy</p>
+      <h2 class="h2" style="margin-top:20px">Strategy that begins <em>before the filing.</em></h2>
+      <p class="lead" style="margin-top:24px">Registration disputes reward preparation. The firm assesses the strength of the claim, the evidence available and the commercial goal, and then decides whether to oppose, cancel, negotiate or resolve the matter at the outset.</p>
+      <ul style="list-style:none;margin-top:28px">
+        <sc-for list="{{strategy}}" as="s" hint-placeholder-count="4">
+          <li style="padding:16px 0;border-top:1px solid rgba(37,42,48,.2);font-size:15px;font-weight:600;display:flex;gap:14px"><span style="color:#6F6040">&#9670;</span>{{s}}</li>
+        </sc-for>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TERMS + FAQ -->
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">06 &mdash; Terminology</p>
+      <h2 class="h2" style="margin-top:20px;font-size:clamp(30px,3.4vw,48px)">Terms worth <em>knowing.</em></h2>
+      <dl style="margin:36px 0 0">
+        <sc-for list="{{terms}}" as="d" hint-placeholder-count="5">
+          <div style="padding:18px 0;border-top:1px solid rgba(37,42,48,.2)"><dt class="sf" style="font-size:24px;font-weight:600">{{d.k}}</dt><dd class="t" style="margin:6px 0 0;font-size:14px">{{d.v}}</dd></div>
+        </sc-for>
+      </dl>
+    </div>
+    <div>
+      <p class="ey">07 &mdash; Frequently Asked</p>
+      <h2 class="h2" style="margin-top:20px;font-size:clamp(30px,3.4vw,48px)">Questions about <em>TTAB proceedings.</em></h2>
+      <div style="margin-top:36px;border-bottom:1px solid rgba(37,42,48,.2)">
+        <sc-for list="{{faqs}}" as="q" hint-placeholder-count="5">
+          <details style="border-top:1px solid rgba(37,42,48,.2);padding:22px 0">
+            <summary style="display:flex;justify-content:space-between;gap:20px;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:500;line-height:1.2"><span>{{q.q}}</span><span aria-hidden="true" style="color:#6F6040;font-size:26px;line-height:1">+</span></summary>
+            <p class="t" style="margin-top:14px;max-width:560px">{{q.a}}</p>
+          </details>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      facts: [
+        { k: 'Forum', v: 'Administrative tribunal within the USPTO' },
+        { k: 'Hears', v: 'Oppositions, cancellations, concurrent use and ex parte appeals' },
+        { k: 'Decides', v: 'Whether a mark may be registered, or a registration maintained' },
+        { k: 'Record', v: 'Decided on pleadings, discovery, testimony and briefs' }
+      ],
+      procs: [
+        { n: 'i.', t: 'Opposition', d: 'A challenge to a trademark application after it is published for opposition, before registration issues. Strict deadlines apply, and extensions are possible.',
+          items: ['A competitor applies for a confusingly similar mark', 'A published application would block your brand’s growth', 'A mark appears descriptive of the goods or services'] },
+        { n: 'ii.', t: 'Cancellation', d: 'A petition to cancel an existing registration. The available grounds depend on how long the registration has been on the register.',
+          items: ['A registration stands in the way of your own filing', 'The registered mark is no longer in use', 'A registration was obtained on a false basis'] }
+      ],
+      grounds: [
+        { n: 'a.', t: 'Likelihood of confusion', d: 'The mark so resembles a prior mark that consumers are likely to be misled.' },
+        { n: 'b.', t: 'Descriptiveness or genericness', d: 'The mark merely describes the goods, or names the goods themselves.' },
+        { n: 'c.', t: 'Abandonment or non-use', d: 'The mark is not in use and not intended to be resumed.' },
+        { n: 'd.', t: 'Lack of bona fide intent', d: 'No genuine intent to use the mark in commerce when applying.' },
+        { n: 'e.', t: 'Fraud on the USPTO', d: 'A knowingly false, material statement made to obtain or keep a registration.' },
+        { n: 'f.', t: 'Dilution', d: 'Impairment of a famous mark’s distinctiveness or reputation.' }
+      ],
+      steps: [
+        { n: '01', t: 'Pleadings', d: 'Notice of opposition or petition to cancel, followed by the answer.' },
+        { n: '02', t: 'Discovery', d: 'Interrogatories, document requests, admissions and depositions.' },
+        { n: '03', t: 'Evidence', d: 'Testimony and documents submitted during set trial periods.' },
+        { n: '04', t: 'Briefing', d: 'Final briefs apply the law to the record.' },
+        { n: '05', t: 'Hearing', d: 'Optional oral argument before the Board panel.' },
+        { n: '06', t: 'Decision', d: 'A written ruling; further review may be available.' }
+      ],
+      strategy: ['Early assessment of claim strength and available evidence', 'Settlement and coexistence agreements where they serve the client', 'Disciplined discovery that builds the record', 'Coordination with parallel court litigation'],
+      terms: [
+        { k: 'Notice of Opposition', v: 'The pleading that starts an opposition.' },
+        { k: 'Petition to Cancel', v: 'The pleading that starts a cancellation.' },
+        { k: 'Discovery', v: 'The exchange of information before trial.' },
+        { k: 'Trial period', v: 'The window in which each side submits evidence.' },
+        { k: 'Estoppel', v: 'A bar on re-arguing issues already decided.' }
+      ],
+      faqs: [
+        { q: 'How long does a TTAB proceeding take?', a: '[Placeholder — timing to be confirmed by the firm. Proceedings often run for a year or more.]' },
+        { q: 'Can the TTAB award damages?', a: 'No. The Board decides registrability. Monetary remedies are pursued in court.' },
+        { q: 'What is the deadline to oppose?', a: 'Opposition is tied to the publication of the application, with extensions possible. [Final wording subject to attorney review.]' },
+        { q: 'Can a dispute settle before a decision?', a: 'Many do. Settlement and coexistence terms can resolve a matter at any stage.' },
+        { q: 'Does the firm handle appeals?', a: '[To be confirmed by the firm — federal appeals are not yet an approved service.]' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

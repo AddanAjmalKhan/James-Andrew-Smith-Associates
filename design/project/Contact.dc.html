@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contact</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.sf{font-family:'Cormorant Garamond',serif}
+label.f{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6F6040;margin-bottom:10px}
+.in{width:100%;border:0;border-bottom:1px solid rgba(37,42,48,.5);background:transparent;padding:12px 0 14px;font:500 17px 'Manrope',sans-serif;color:#252A30;border-radius:0;outline:none}
+.in:focus{border-bottom:2px solid #252A30}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:18px 32px;background:#252A30;color:#F2EFE8;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30;cursor:pointer;font-family:'Manrope',sans-serif}
+.btn:hover{background:#B6A584;color:#252A30;border-color:#B6A584}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="Contact" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="light" crumb="Contact" eyebrow="Contact" title="Tell us about" title-em="your matter." lead="Request a consultation with the firm. We respond to inquiries during business hours." hint-size="100%,560px"></dc-import>
+
+<section style="background:#F2EFE8;padding:0 0 clamp(72px,9vw,120px)">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:64px 96px">
+    <div style="grid-column:span 2;min-width:min(100%,340px)">
+      <sc-if value="{{notSent}}" hint-placeholder-val="{{true}}">
+        <form onSubmit="{{submit}}" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:36px 40px">
+          <div><label class="f" for="nm">Full name</label><input class="in" id="nm" name="name" type="text" required placeholder="Your name"></div>
+          <div><label class="f" for="em">Email address</label><input class="in" id="em" name="email" type="email" required placeholder="you@company.com"></div>
+          <div style="grid-column:1/-1"><label class="f" for="pa">Practice area</label>
+            <select class="in" id="pa" name="area"><option>Select a practice area</option><option>TTAB Opposition</option><option>TTAB Cancellation</option><option>Trademark Infringement</option><option>Damages &amp; Recovery</option><option>Enforcement &amp; Protection</option><option>Registration &amp; Prosecution</option><option>Other / Not sure</option></select></div>
+          <div style="grid-column:1/-1"><label class="f" for="ms">How can we help?</label><textarea class="in" id="ms" name="message" rows="4" placeholder="A brief, general description of your matter" style="resize:vertical"></textarea></div>
+          <div style="grid-column:1/-1;border:1px solid rgba(37,42,48,.25);background:#E8E6E1;padding:20px 22px;font-size:13px;line-height:1.7;color:#3a3f45">
+            <strong>Please read.</strong> Submitting this form does not create an attorney-client relationship. Do not include confidential or privileged information; this form is not a secure channel. By submitting you acknowledge the Privacy Policy. [Final notice subject to attorney review.]
+          </div>
+          <div style="grid-column:1/-1"><button type="submit" class="btn">Send inquiry <span aria-hidden="true">&rarr;</span></button></div>
+        </form>
+      </sc-if>
+      <sc-if value="{{sent}}" hint-placeholder-val="{{false}}">
+        <div role="status" style="border:1px solid #252A30;padding:clamp(32px,5vw,64px);background:#252A30;color:#F2EFE8">
+          <p class="ey" style="color:#B6A584">Inquiry received</p>
+          <h2 class="h2" style="margin-top:18px;color:#F2EFE8">Thank you. <em style="color:#B6A584">We will be in touch.</em></h2>
+          <p style="margin-top:22px;font-size:16px;line-height:1.7;color:rgba(242,239,232,.8);max-width:520px">Your inquiry has been sent. Receipt of it does not create an attorney-client relationship. We respond during business hours, Monday to Friday.</p>
+        </div>
+      </sc-if>
+    </div>
+    <aside style="align-self:start;border-top:3px solid #B6A584;padding-top:28px">
+      <h2 class="sf" style="font-size:34px;font-weight:500">The office</h2>
+      <p class="t" style="margin-top:18px;color:#252A30">6060 Center Dr, 10th Floor<br>Los Angeles, CA 90045<br>United States</p>
+      <dl style="margin:28px 0 0;font-size:14px;line-height:1.6">
+        <dt class="ey" style="font-size:11px">Email</dt><dd style="margin:6px 0 20px"><a href="mailto:info@jamesandrewassociates.com">info@jamesandrewassociates.com</a></dd>
+        <dt class="ey" style="font-size:11px">Telephone</dt><dd style="margin:6px 0 20px">[Telephone number pending]</dd>
+        <dt class="ey" style="font-size:11px">Hours</dt><dd style="margin:6px 0 0">Monday&ndash;Friday, 9:00 AM&ndash;5:00 PM<br>California local time</dd>
+      </dl>
+      <div style="margin-top:32px;height:220px;background:repeating-linear-gradient(135deg,#E8E6E1 0 10px,#EEEBE4 10px 20px);display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4a4f55;padding:16px">Google Maps embed placeholder</div>
+    </aside>
+  </div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3100}}'>
+class Component extends DCLogic {
+  state = { sent: false };
+  renderVals() {
+    return {
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      submit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

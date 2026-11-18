@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About the Firm</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.dk .ey{color:#B6A584}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.dk .h2 em{color:#B6A584}
+.lead{font-size:17.5px;line-height:1.75;color:#4a4f55}
+.dk .lead{color:rgba(242,239,232,.78)}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.dk .t{color:rgba(242,239,232,.76)}
+.sf{font-family:'Cormorant Garamond',serif}
+.ph{background:repeating-linear-gradient(135deg,#E8E6E1 0 10px,#EEEBE4 10px 20px);color:#4a4f55;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:20px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;background:#252A30;color:#F2EFE8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid #252A30}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="About" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="light" crumb="About the Firm" eyebrow="About &middot; Est. 2012" title="An IP practice with" title-em="a point of view." lead="James Andrew Smith &amp; Associates was founded in Los Angeles in 2012 to represent brand owners in the disputes that matter most to them." hint-size="100%,560px"></dc-import>
+
+<section class="sec" style="background:#F2EFE8;padding-top:0">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px 96px;align-items:center">
+    <div>
+      <p class="ey">01 &mdash; History</p>
+      <h2 class="h2" style="margin-top:20px">Since <em>2012,</em> in Los Angeles.</h2>
+      <p class="lead" style="margin-top:28px">The firm concentrates on trademark and intellectual property disputes: proceedings before the USPTO Trademark Trial and Appeal Board, infringement litigation and the pursuit of financial remedies.</p>
+      <p class="t" style="margin-top:18px">[Firm history narrative to be supplied or approved by the firm.]</p>
+    </div>
+    <div class="ph" style="height:clamp(420px,44vw,580px);border-radius:240px 240px 0 0;max-width:460px;width:100%;justify-self:center">Photography placeholder<br>Office / Los Angeles</div>
+  </div>
+</section>
+
+<section class="sec dk" style="background:#252A30;color:#F2EFE8">
+  <div class="w">
+    <p class="ey">02 &mdash; Philosophy &amp; Approach</p>
+    <h2 class="h2" style="margin-top:20px;max-width:820px">Principles that shape <em>every matter.</em></h2>
+    <div style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 40px">
+      <sc-for list="{{values}}" as="v" hint-placeholder-count="4">
+        <div style="padding:28px 0;border-top:1px solid rgba(182,165,132,.4)">
+          <p class="sf" style="font-size:48px;line-height:1;font-style:italic;color:#B6A584">{{v.n}}</p>
+          <h3 class="sf" style="font-size:30px;font-weight:500;line-height:1.1;margin-top:18px">{{v.t}}</h3>
+          <p class="t" style="margin-top:12px;font-size:14.5px">{{v.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#F2EFE8">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px 96px">
+    <div>
+      <p class="ey">03 &mdash; Specialization &amp; Reach</p>
+      <h2 class="h2" style="margin-top:20px">A focused practice with <em>international reach.</em></h2>
+    </div>
+    <div>
+      <p class="lead">The firm serves clients across the United States and works with international companies entering or operating in the US market. Representation in Canada and the United Kingdom is subject to verification of the firm&rsquo;s service arrangements and professional authorizations.</p>
+      <div style="margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:0;border:1px solid rgba(37,42,48,.2)">
+        <sc-for list="{{reach}}" as="r" hint-placeholder-count="3">
+          <div style="padding:22px;border-right:1px solid rgba(37,42,48,.14)"><p class="sf" style="font-size:28px;font-weight:500">{{r.t}}</p><p style="font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6F6040;margin-top:8px">{{r.s}}</p></div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#E8E6E1">
+  <div class="w">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+      <div><p class="ey">04 &mdash; Commitment to Clients</p><h2 class="h2" style="margin-top:20px;max-width:640px">What clients <em>can expect.</em></h2></div>
+      <a class="btn" href="Attorneys.dc.html">Meet the attorneys &rarr;</a>
+    </div>
+    <div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px">
+      <sc-for list="{{commit}}" as="c" hint-placeholder-count="3">
+        <div style="background:#F2EFE8;padding:34px 30px;border-top:3px solid #B6A584">
+          <h3 class="sf" style="font-size:30px;font-weight:500;line-height:1.1">{{c.t}}</h3>
+          <p class="t" style="margin-top:12px;font-size:14.5px">{{c.d}}</p>
+        </div>
+      </sc-for>
+    </div>
+    <p class="t" style="margin-top:36px;font-size:13px;max-width:700px">Team size: the brief reports a team of 15+ attorneys and professionals; the exact number of attorneys is to be confirmed before publication.</p>
+  </div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      values: [
+        { n: 'i.', t: 'Precision', d: 'Claims, evidence and filings are built to hold up under scrutiny.' },
+        { n: 'ii.', t: 'Candor', d: 'Clients receive a realistic view of risk, cost and outcome.' },
+        { n: 'iii.', t: 'Preparation', d: 'Matters are prepared as though they will be decided on the record.' },
+        { n: 'iv.', t: 'Value', d: 'Strategy is tied to the commercial goal, including financial recovery.' }
+      ],
+      reach: [{ t: 'United States', s: 'Primary market' }, { t: 'Canada', s: 'To be verified' }, { t: 'United Kingdom', s: 'To be verified' }],
+      commit: [
+        { t: 'Clear communication', d: 'Plain-language updates at each stage of the matter.' },
+        { t: 'Responsive access', d: 'Inquiries answered during business hours, Monday to Friday.' },
+        { t: 'Confidentiality', d: 'Sensitive information is handled with care once the firm is engaged.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

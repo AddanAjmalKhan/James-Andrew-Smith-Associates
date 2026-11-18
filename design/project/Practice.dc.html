@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Practice Areas</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F2EFE8;color:#252A30;font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}
+a{color:inherit}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6F6040}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em}
+.h2 em{font-style:italic;color:#6F6040}
+.t{font-size:15px;line-height:1.75;color:#4a4f55}
+.sf{font-family:'Cormorant Garamond',serif}
+.row{display:grid;grid-template-columns:70px minmax(0,1.1fr) minmax(0,1.4fr) 40px;gap:24px;align-items:center;padding:36px 20px;border-top:1px solid rgba(37,42,48,.25);text-decoration:none;color:#252A30;transition:background .3s,color .3s,padding .3s}
+.row:hover{background:#252A30;color:#F2EFE8;padding-left:32px}
+.row .m{color:#4a4f55;transition:color .3s}
+.row:hover .m{color:rgba(242,239,232,.78)}
+.row:hover .n{color:#B6A584}
+@media (max-width:760px){.row{grid-template-columns:44px 1fr;}.row .m,.row .ar{grid-column:2}}
+</style>
+</helmet>
+<div>
+<dc-import name="Header" active="Practice Areas" hint-size="100%,160px"></dc-import>
+<dc-import name="PageHero" tone="light" crumb="Practice Areas" eyebrow="Practice Areas" title="Eight practices, one" title-em="specialization." lead="Every service centers on protecting, challenging and enforcing trademark rights. Final service list is subject to confirmation by the firm." hint-size="100%,560px"></dc-import>
+
+<section class="sec" style="background:#F2EFE8;padding-top:0">
+  <div class="w">
+    <div style="border-bottom:1px solid rgba(37,42,48,.25)">
+      <sc-for list="{{areas}}" as="a" hint-placeholder-count="8">
+        <a class="row" href="{{a.href}}">
+          <span class="n sf" style="font-size:26px;font-style:italic;color:#6F6040">{{a.n}}</span>
+          <h3 class="sf" style="font-size:clamp(28px,3vw,42px);font-weight:500;line-height:1.05">{{a.t}}</h3>
+          <p class="m" style="font-size:15px;line-height:1.7">{{a.d}}</p>
+          <span class="ar" aria-hidden="true" style="font-size:24px;text-align:right">&rarr;</span>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#E8E6E1">
+  <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 96px">
+    <div><p class="ey">Each practice page includes</p><h2 class="h2" style="margin-top:20px;font-size:clamp(30px,3.6vw,52px)">A consistent, <em>useful structure.</em></h2></div>
+    <ul style="list-style:none;columns:2;column-gap:40px;min-width:0">
+      <sc-for list="{{parts}}" as="p" hint-placeholder-count="7">
+        <li style="break-inside:avoid;padding:14px 0;border-top:1px solid rgba(37,42,48,.22);font-size:14.5px;font-weight:600;display:flex;gap:12px"><span style="color:#6F6040">&#9670;</span>{{p}}</li>
+      </sc-for>
+    </ul>
+  </div>
+  <div class="w" style="margin-top:56px"><p class="t" style="font-size:13px;max-width:720px">Additional services &mdash; copyright disputes, patent litigation, trade secrets, licensing or federal appeals &mdash; will be added only if confirmed by the firm.</p></div>
+</section>
+
+<dc-import name="CtaBand" hint-size="100%,560px"></dc-import>
+<dc-import name="Footer" hint-size="100%,760px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      areas: [
+        { n: '01', t: 'TTAB Opposition', d: 'Challenging pending applications before the Trademark Trial and Appeal Board.', href: 'TTAB.dc.html' },
+        { n: '02', t: 'TTAB Cancellation', d: 'Seeking cancellation of registrations that block or threaten your brand.', href: 'TTAB.dc.html' },
+        { n: '03', t: 'Trademark Infringement Litigation', d: 'Enforcement in federal court against unauthorized and confusing use.', href: 'Infringement.dc.html' },
+        { n: '04', t: 'Damages & Monetary Recovery', d: 'Pursuing lost profits, defendant’s profits, royalties and related relief.', href: 'Damages.dc.html' },
+        { n: '05', t: 'Enforcement & Protection', d: 'Demand letters, platform takedowns and early-stage enforcement strategy.', href: 'Infringement.dc.html' },
+        { n: '06', t: 'Registration & Prosecution', d: 'Searching, filing and prosecuting trademark applications.', href: 'Contact.dc.html' },
+        { n: '07', t: 'Intellectual Property Litigation', d: 'Representation in wider intellectual property disputes.', href: 'Contact.dc.html' },
+        { n: '08', t: 'Brand Protection', d: 'Portfolio strategy and monitoring for brand owners.', href: 'Contact.dc.html' }
+      ],
+      parts: ['Professional introduction', 'The legal issue explained', 'Common situations', 'Services and approach', 'Relevant legal terminology', 'Frequently asked questions', 'Consultation call to action']
+    };
+  }
+}
+</script>
+</body>
+</html>
