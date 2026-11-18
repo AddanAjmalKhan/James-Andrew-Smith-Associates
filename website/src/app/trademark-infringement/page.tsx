@@ -24,6 +24,7 @@ export default function InfringementPage() {
         crumb="Trademark Infringement" eyebrow="Practice · Enforcement & litigation"
         title="When your mark is used" em="without your consent."
         lead="Trademark infringement undermines the goodwill a brand has earned. The firm helps owners evaluate their options and enforce their rights."
+        image={{ src: "/images/infringement-seal.jpg", alt: "A gold embossed seal, symbol of a registered mark" }}
       />
 
       <Section flush className="pb-24">
@@ -33,7 +34,7 @@ export default function InfringementPage() {
             <p className="lead mt-7">{infringement.overview[0]}</p>
             <p className="prose-body mt-5">{infringement.overview[1]}</p>
           </div>
-          <Photo src="/images/infringement-seal.jpg" alt="A gold embossed seal, symbol of a registered mark" arch className="mx-auto h-[clamp(360px,38vw,520px)] w-full max-w-[420px]" />
+          <Photo src="/images/insight-infringement.jpg" alt="A wooden stamp resting on a legal document" arch className="mx-auto h-[clamp(360px,38vw,520px)] w-full max-w-[420px]" />
         </div>
       </Section>
 

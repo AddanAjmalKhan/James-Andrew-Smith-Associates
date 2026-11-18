@@ -22,6 +22,7 @@ export default function CaseExperiencePage() {
         crumb="Case Experience" eyebrow="Case Experience"
         title="Experience, presented" em="with discretion."
         lead="Anonymized representative matters. No client names, no confidential information, and only results the firm has approved."
+        image={{ src: "/images/insight-litigation.jpg", alt: "Two people reviewing papers at a table" }}
       />
       <StatsSection eyebrow="Reported figures" heading="Client-provided figures," headingEm="pending verification." />
       <Section>

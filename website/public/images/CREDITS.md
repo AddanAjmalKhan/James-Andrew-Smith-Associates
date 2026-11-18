@@ -13,3 +13,8 @@ These are stock placeholders; replace with the firm's own photography when avail
 - insight-damages.jpg — photo-1631557777232-a2632ae3c67d — "a laptop computer sitting on top of a wooden desk" — https://unsplash.com/photos/1631557777232-a2632ae3c67d
 - infringement-seal.jpg — photo-1526979887034-612a597add81 — "round gold-colored coin on white surface" — https://unsplash.com/photos/1526979887034-612a597add81
 - insight-infringement.jpg — photo-1619418602850-35ad20aa1700 — "A wooden rubber stamp resting on an open German legal document" — https://unsplash.com/photos/1619418602850-35ad20aa1700
+- about-conference-la.jpg — photo-1779700210487-a01758a3c55a — "Empty conference room with a panoramic city view at sunset" — https://unsplash.com/photos/1779700210487-a01758a3c55a
+- contact-meeting.jpg — photo-1579389083046-e3df9c2b3325 — "two people sitting at a table with laptops" — https://unsplash.com/photos/1579389083046-e3df9c2b3325
+- damages-coins.jpg — photo-1762884613665-43e760bb15b2 — "A pile of gold coins on a dark background" — https://unsplash.com/photos/1762884613665-43e760bb15b2
+- ttab-library.jpg — photo-1698360308566-5e2e8353dbf2 — "a room with a spiral staircase in the middle of it" — https://unsplash.com/photos/1698360308566-5e2e8353dbf2
+- practice-reading-room.jpg — photo-1531429745839-827a6a45e040 — "building interior with chandeliers and desks" — https://unsplash.com/photos/1531429745839-827a6a45e040

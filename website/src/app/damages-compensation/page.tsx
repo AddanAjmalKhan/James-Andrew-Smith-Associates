@@ -25,6 +25,7 @@ export default function DamagesPage() {
         tone="dark" crumb="Damages & Compensation" eyebrow="Priority practice · Monetary remedies"
         title="Pursuing the financial value of" em="your brand."
         lead="When a trademark is infringed, the injury is often financial. The firm builds the evidentiary and legal case for the monetary remedies the law may allow."
+        image={{ src: "/images/damages-coins.jpg", alt: "Stacks of gold coins on a dark background", position: "88% center" }}
       />
 
       <Section>

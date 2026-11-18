@@ -17,6 +17,7 @@ export default function InsightsPage() {
         crumb="Insights" eyebrow="Legal Insights"
         title="Perspective on trademark law," em="plainly put."
         lead="Articles on TTAB updates, trademark law, USPTO developments, infringement, intellectual property litigation, and damages and compensation. Headlines are sample placeholders."
+        image={{ src: "/images/insight-ttab.jpg", alt: "A person reviewing a legal document" }}
       />
       <Suspense>
         <InsightsBrowser />

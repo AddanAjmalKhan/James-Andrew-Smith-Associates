@@ -21,6 +21,7 @@ export default function PracticeAreasPage() {
         crumb="Practice Areas" eyebrow="Practice Areas"
         title="Eight practices, one" em="specialization."
         lead="Every service centers on protecting, challenging and enforcing trademark and intellectual property rights. The final service list is subject to confirmation by the firm."
+        image={{ src: "/images/practice-reading-room.jpg", alt: "A grand law library reading room with chandeliers" }}
       />
       <Section flush className="pb-24">
         <div className="border-b border-charcoal/25">

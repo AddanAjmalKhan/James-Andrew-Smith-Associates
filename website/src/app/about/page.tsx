@@ -1,7 +1,7 @@
-import { PageHero } from "@/components/sections/PageHero";
+import Link from "next/link";
 import { CtaSection } from "@/components/sections/CtaSection";
 import { Section } from "@/components/ui/Section";
-import { Heading } from "@/components/ui/Heading";
+import { Heading, Eyebrow } from "@/components/ui/Heading";
 import { Button } from "@/components/ui/Button";
 import { Photo } from "@/components/ui/Photo";
 import { Carousel } from "@/components/ui/Carousel";
@@ -22,23 +22,61 @@ const principles = [
   { n: "iv.", t: "Value", d: "Strategy is tied to the commercial goal, including financial recovery." },
 ];
 
+const facts = [
+  { k: "Established", v: String(site.established) },
+  { k: "Headquarters", v: "Los Angeles, CA" },
+  { k: "Primary market", v: "United States" },
+  { k: "Focus", v: "Trademark & IP law" },
+];
+
 export default function AboutPage() {
   return (
     <>
-      <PageHero
-        crumb="About the Firm" eyebrow={`About · Established ${site.established}`}
-        title="An IP practice with" em="a point of view."
-        lead={`${site.name} was established in ${site.established} in Los Angeles, California, to represent brand owners in intellectual property and trademark disputes.`}
-      />
-
-      <Section flush className="pb-24">
-        <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
+      {/* Hero + history as one composition */}
+      <section className="overflow-hidden bg-ivory">
+        <div className="container-page grid items-center gap-12 pb-16 pt-10 md:pt-14 lg:grid-cols-[1.25fr_0.75fr] lg:gap-20 lg:pb-24">
           <div>
-            <Heading eyebrow="01 — Firm History" em={`${site.established},`}>Since</Heading>
-            <p className="lead mt-7">The firm concentrates on trademark and intellectual property disputes: proceedings before the USPTO Trademark Trial and Appeal Board, trademark infringement litigation and the pursuit of financial remedies.</p>
-            <p className="prose-body mt-5">[Firm history narrative to be supplied or approved by the firm.]</p>
+            <nav aria-label="Breadcrumb" className="text-xs tracking-wide text-ink">
+              <Link href="/" className="hover:underline">Home</Link> <span aria-hidden>/</span> <span>About the Firm</span>
+            </nav>
+            <Eyebrow className="mt-10">About · Established {site.established}</Eyebrow>
+            <h1 className="mt-5 max-w-3xl text-balance text-display-xl font-medium">
+              An IP practice with <em className="italic text-champagne-deep">a point of view.</em>
+            </h1>
+            <p className="lead mt-7 max-w-xl">
+              {site.name} was established in {site.established} in Los Angeles, California, to represent brand owners in intellectual property and trademark disputes.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3.5">
+              <Button href="/contact">Request a Consultation</Button>
+              <Button href="/attorneys" variant="outline" arrow={false}>Meet the attorneys</Button>
+            </div>
           </div>
-          <Photo src="/images/about-office.jpg" alt="Light-filled office corridor with glass partitions" arch className="mx-auto h-[clamp(380px,44vw,560px)] w-full max-w-[440px]" />
+          <Photo
+            src="/images/about-conference-la.jpg" alt="Conference table overlooking the Los Angeles skyline" arch priority
+            className="mx-auto h-[clamp(340px,40vw,520px)] w-full max-w-[400px] lg:mx-0 lg:justify-self-end"
+          />
+        </div>
+
+        {/* Firm facts strip (all from the brief) */}
+        <div className="border-y border-charcoal/20 bg-soft">
+          <dl className="container-page grid grid-cols-2 lg:grid-cols-4">
+            {facts.map((f, i) => (
+              <div key={f.k} className={`py-6 pr-4 lg:px-8 lg:first:pl-0 ${i > 0 ? "lg:border-l lg:border-charcoal/20" : ""} ${i % 2 === 1 ? "pl-4 border-l border-charcoal/20 lg:pl-8" : ""}`}>
+                <dt className="text-[11px] font-bold uppercase tracking-eyebrow text-champagne-deep">{f.k}</dt>
+                <dd className="mt-2 font-serif text-[24px] font-medium leading-tight md:text-[28px]">{f.v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <Section>
+        <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-24">
+          <Heading eyebrow="01 — Firm History" em={`${site.established},`}>Since</Heading>
+          <div>
+            <p className="lead">The firm concentrates on trademark and intellectual property disputes: proceedings before the USPTO Trademark Trial and Appeal Board, trademark infringement litigation and the pursuit of financial remedies.</p>
+            <p className="prose-body mt-5 border-l-2 border-champagne pl-5">[Firm history narrative to be supplied or approved by the firm.]</p>
+          </div>
         </div>
       </Section>
 

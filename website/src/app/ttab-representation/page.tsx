@@ -23,6 +23,7 @@ export default function TtabPage() {
         tone="dark" crumb="TTAB Representation" eyebrow="Priority practice · USPTO Trademark Trial and Appeal Board"
         title="Trademark disputes decided" em="on the record."
         lead="Representation in TTAB opposition and cancellation proceedings: the pleadings, the discovery, the evidence and the briefs that decide who holds the registration."
+        image={{ src: "/images/ttab-library.jpg", alt: "A law library with a spiral staircase and reading desks" }}
       />
 
       <Section>
