@@ -16,7 +16,7 @@ export default function InsightsPage() {
       <PageHero
         crumb="Insights" eyebrow="Legal Insights"
         title="Perspective on trademark law," em="plainly put."
-        lead="Articles on TTAB updates, trademark law, USPTO developments, infringement, intellectual property litigation, and damages and compensation. Headlines are sample placeholders."
+        lead="Articles on TTAB updates, trademark law, USPTO developments, infringement, intellectual property litigation, and damages and compensation. Articles are drafts pending review by the firm’s attorneys."
         image={{ src: "/images/insight-ttab.jpg", alt: "A person reviewing a legal document" }}
       />
       <Suspense>
