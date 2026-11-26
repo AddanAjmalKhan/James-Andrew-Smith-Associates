@@ -319,6 +319,58 @@ export const articles: Article[] = [
     ],
   },
 
+  {
+    ...base, ...img.meeting,
+    slug: "first-time-trademark-filing-guide",
+    title: "Your first trademark filing: the process step by step",
+    category: "Trademark Law",
+    excerpt: "From the first search to a maintained registration, the process has clear stages. Knowing them removes much of the uncertainty.",
+    keyPoints: [
+      "A clearance search comes before filing, not after.",
+      "Examination can produce an office action that needs a timely response.",
+      "Registration is followed by ongoing maintenance filings.",
+    ],
+    sections: [
+      { heading: "Before you file", text: ["A search for similar marks and a review of how the name will be read by consumers help identify problems early. Decisions made at this stage include which goods and services to list, which classes to file in, and whether the filing basis is use in commerce or intent to use."] },
+      { heading: "Examination and publication", text: ["After filing, an examining attorney reviews the application. If there are issues, the USPTO issues an office action with a deadline to respond. Once the application is approved, the mark is published for opposition, and a registration or notice of allowance follows if no one objects."] },
+      { heading: "After registration", text: ["Registration is not the end. Owners must file maintenance documents at set intervals, keep using the mark, and watch for conflicting filings. A simple calendar of deadlines keeps the registration in force."] },
+    ],
+  },
+  {
+    ...base, ...img.city,
+    slug: "protect-your-brand-early",
+    title: "Why the timing of trademark protection matters",
+    category: "Trademark Law",
+    excerpt: "The earlier a brand is searched, filed and documented, the more options it keeps. Waiting can mean a costly rebrand.",
+    keyPoints: [
+      "An earlier filing date can help establish priority.",
+      "Unprotected brands risk conflicts with later users or filers.",
+      "A rebrand after growth is usually far more expensive than early clearance.",
+    ],
+    sections: [
+      { heading: "Priority and risk", text: ["Trademark disputes often turn on who has rights first. Filing early, and keeping dated evidence of use, strengthens a brand owner’s position if another party later adopts a similar name."] },
+      { heading: "The cost of waiting", text: ["A brand that has grown without protection can face a demand to stop using its name, or find that someone else holds a registration that blocks it. Changing names after building recognition affects signage, packaging, marketing and customer trust."] },
+      { heading: "Practical steps", text: ["Search before launch, file once the name is chosen, use the mark consistently and keep records. For brands with plans to expand, consider the markets where protection will be needed."] },
+    ],
+  },
+  {
+    ...base, ...img.seal,
+    slug: "trademarks-as-a-business-asset",
+    title: "Trademarks as a business asset when you scale",
+    category: "Trademark Law",
+    excerpt: "As a business grows, its name and logo carry more value. Registered rights make that value easier to defend, license and sell.",
+    keyPoints: [
+      "A registered mark can be licensed, assigned and used as part of a business’s value.",
+      "Consistent use across teams and markets protects the mark.",
+      "Investors and buyers often review trademark ownership during due diligence.",
+    ],
+    sections: [
+      { heading: "A growing asset", text: ["Customers connect a business’s reputation with its name and logo. Registration helps secure the exclusive right to use that identity for the registered goods and services, which supports growth into new products and markets."] },
+      { heading: "Managing use as you expand", text: ["As teams, partners and licensees multiply, the mark must be used consistently and within agreed limits. Licenses should include quality control so rights are not weakened."] },
+      { heading: "Due diligence", text: ["Investors and acquirers commonly examine who owns the marks, whether they are registered and maintained, and whether any disputes exist. Clean records make transactions smoother."] },
+    ],
+  },
+
   /* ───────────── USPTO Developments ───────────── */
   {
     ...base, ...img.uspto,
