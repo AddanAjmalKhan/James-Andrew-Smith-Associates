@@ -10,7 +10,7 @@ import { InlineCta } from "@/components/sections/InlineCta";
 import { PracticeAreaCard } from "@/components/cards/PracticeAreaCard";
 import { ArticleCard } from "@/components/cards/ArticleCard";
 import { practiceAreas } from "@/data/practice-areas";
-import { attorneys } from "@/data/attorneys";
+import { attorneys, attorneySummary } from "@/data/attorneys";
 import { articles } from "@/data/articles";
 import { disclaimers, site } from "@/data/site";
 import { ttab } from "@/data/pages/ttab";
@@ -159,7 +159,7 @@ export function AttorneyIntro() {
       <div className="mt-10 md:mt-14">
         <Carousel label="Attorneys" desktopClassName="md:grid md:grid-cols-3 md:gap-10" slideWidth="basis-[72%]">
           {attorneys.map((a) => (
-            <Link key={a.slug} href="/attorneys" className="group block">
+            <Link key={a.slug} href={`/attorneys/${a.slug}`} className="group block">
               {a.photo ? (
                 <Photo src={a.photo} alt={`Portrait of ${a.name}`} arch position={a.photoPosition} sizes="300px" className="h-[340px] w-full max-w-[300px] md:h-[400px]" />
               ) : (
@@ -167,7 +167,7 @@ export function AttorneyIntro() {
               )}
               <h3 className="mt-6 text-[28px] font-medium leading-[1.05] md:text-[32px]">{a.name}</h3>
               <p className="mt-2.5 text-xs font-bold uppercase tracking-[0.16em] text-champagne-deep">{a.position ?? a.positionNote}</p>
-              <p className="prose-body mt-2.5">[Biography pending client approval]</p>
+              <p className="prose-body mt-2.5 text-sm">{attorneySummary(a) ?? "[Biography pending client approval]"}</p>
             </Link>
           ))}
         </Carousel>

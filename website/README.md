@@ -48,7 +48,7 @@ src/
 ## Before launch
 
 - Supply real logo, photographs, bios, telephone, LinkedIn, privacy policy, disclaimers.
-- Connect `/api/contact` to an email provider and add rate limiting.
+- Contact form: set `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` in Vercel (see `.env.example`) and add the Resend DNS records at the domain registrar.
 - Confirm practice-area list, statistics and the $15M+ recovery categorisation.
 
 ## Insights content
