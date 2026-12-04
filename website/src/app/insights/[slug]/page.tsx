@@ -42,7 +42,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
           <h1 className="mt-5 max-w-4xl text-balance text-display-xl font-medium">{article.title}</h1>
           <p className="mt-6 max-w-2xl text-lg leading-[1.7] text-ink">{article.excerpt}</p>
           <p className="mt-6 text-[13px] tracking-wide text-ink">
-            {article.author ?? "[Author]"} · {article.date ?? "[Publication date]"} · {readMinutes(article)} min read
+            {article.date ?? "[Publication date]"} · {readMinutes(article)} min read
             {article.draft && <span className="ml-3 inline-block border border-champagne-deep px-2 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-champagne-deep">Draft · pending attorney review</span>}
           </p>
         </header>

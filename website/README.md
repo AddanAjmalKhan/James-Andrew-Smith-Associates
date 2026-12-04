@@ -55,5 +55,5 @@ src/
 
 `src/data/articles.ts` holds 22 draft articles. Their **topics** were chosen after reviewing two third-party
 trademark blogs supplied by the project lead; the **wording is original** (no text copied). All articles are
-drafts pending attorney review, with dates and authors left as placeholders. Verify fees and deadlines
+drafts pending attorney review, with dates left as placeholders. Verify fees and deadlines
 against current USPTO guidance before publishing.

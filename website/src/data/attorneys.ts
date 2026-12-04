@@ -1,6 +1,7 @@
 /**
- * Attorney profiles (brief §7). Do NOT invent education, bar admissions,
- * biographies or credentials. `null` renders a clearly labelled placeholder.
+ * Attorney profiles (brief §7). Names and photographs were supplied by the firm's lead.
+ * Do NOT invent education, bar admissions, biographies or credentials: `null` renders a
+ * clearly labelled placeholder until genuine details are supplied.
  */
 export type Attorney = {
   slug: string;
@@ -8,6 +9,8 @@ export type Attorney = {
   position: string | null;
   positionNote: string;
   photo: string | null;
+  /** CSS object-position for the arch crop, e.g. "center 20%". */
+  photoPosition?: string;
   bio: string | null;
   education: string[] | null;
   barAdmissions: string[] | null;
@@ -15,26 +18,34 @@ export type Attorney = {
   experience: string | null;
 };
 
+const pending = { bio: null, education: null, barAdmissions: null, practiceAreas: null, experience: null } as const;
+
 export const attorneys: Attorney[] = [
   {
     slug: "james-andrew-smith",
     name: "James Andrew Smith",
     position: null,
     positionNote: "Reported founding attorney (position to be confirmed)",
-    photo: null, bio: null, education: null, barAdmissions: null, practiceAreas: null, experience: null,
+    photo: "/team/james-andrew-smith.jpg",
+    photoPosition: "center 25%",
+    ...pending,
   },
   {
     slug: "samuel-d-sazer",
     name: "Samuel D. Sazer",
     position: null,
     positionNote: "Reported managing attorney (position to be confirmed)",
-    photo: null, bio: null, education: null, barAdmissions: null, practiceAreas: null, experience: null,
+    photo: "/team/samuel-d-sazer.jpg",
+    photoPosition: "center 18%",
+    ...pending,
   },
   {
-    slug: "third-attorney",
-    name: "[Third attorney name pending]",
+    slug: "jason-b-stephens",
+    name: "Jason B. Stephens",
     position: null,
     positionNote: "[Position pending]",
-    photo: null, bio: null, education: null, barAdmissions: null, practiceAreas: null, experience: null,
+    photo: "/team/jason-b-stephens.jpg",
+    photoPosition: "center 25%",
+    ...pending,
   },
 ];

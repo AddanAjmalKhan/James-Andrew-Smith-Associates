@@ -7,7 +7,7 @@
  * out, and firm-specific stories were not reused.
  *
  * Every article is a DRAFT: general information only, to be reviewed and approved by the
- * firm's attorneys before publication. Dates and authors stay as placeholders until supplied.
+ * firm's attorneys before publication. Dates stay as placeholders until supplied.
  * Verify fees, deadlines and rules against current USPTO guidance before publishing.
  */
 export const articleCategories = [
@@ -31,7 +31,6 @@ export type Article = {
   keyPoints: string[];
   sections: ArticleSection[];
   date: string | null;
-  author: string | null;
   /** True until the firm's attorneys approve the text. */
   draft: boolean;
   /** Stock photograph (Unsplash). See public/images/CREDITS.md. */
@@ -39,7 +38,7 @@ export type Article = {
   imageAlt: string;
 };
 
-const base = { date: null, author: null, draft: true } as const;
+const base = { date: null, draft: true } as const;
 
 const img = {
   ttab: { image: "/images/insight-ttab.jpg", imageAlt: "A person reviewing a legal document" },

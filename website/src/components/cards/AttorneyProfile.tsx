@@ -1,4 +1,5 @@
 import { Placeholder } from "@/components/ui/Placeholder";
+import { Photo } from "@/components/ui/Photo";
 import { cn } from "@/lib/utils";
 import type { Attorney } from "@/data/attorneys";
 
@@ -17,7 +18,11 @@ const Field = ({ label, value }: { label: string; value: string[] | string | nul
 export function AttorneyProfile({ attorney }: { attorney: Attorney }) {
   return (
     <article className="grid gap-10 border-t border-charcoal/25 py-16 md:grid-cols-[minmax(0,340px)_1fr] md:gap-16">
-      <Placeholder label={`Professional photograph — ${attorney.name}`} arch className={cn("h-[440px] w-full max-w-[340px]")} />
+      {attorney.photo ? (
+        <Photo src={attorney.photo} alt={`Portrait of ${attorney.name}`} arch position={attorney.photoPosition} sizes="340px" className="h-[440px] w-full max-w-[340px]" />
+      ) : (
+        <Placeholder label={`Professional photograph — ${attorney.name}`} arch className={cn("h-[440px] w-full max-w-[340px]")} />
+      )}
       <div>
         <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-champagne-deep">{attorney.position ?? attorney.positionNote}</p>
         <h2 className="mt-3.5 text-display-lg font-medium">{attorney.name}</h2>

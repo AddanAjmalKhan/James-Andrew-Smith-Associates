@@ -26,6 +26,7 @@ const legalServiceSchema = {
   name: site.name,
   url: site.url,
   email: site.email,
+  telephone: site.phone,
   logo: `${site.url}/brand/logo-mark.svg`,
   foundingDate: String(site.established),
   address: {

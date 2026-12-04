@@ -160,7 +160,11 @@ export function AttorneyIntro() {
         <Carousel label="Attorneys" desktopClassName="md:grid md:grid-cols-3 md:gap-10" slideWidth="basis-[72%]">
           {attorneys.map((a) => (
             <Link key={a.slug} href="/attorneys" className="group block">
-              <Placeholder label={`Portrait — ${a.name}`} arch className="h-[340px] w-full max-w-[300px] md:h-[400px]" />
+              {a.photo ? (
+                <Photo src={a.photo} alt={`Portrait of ${a.name}`} arch position={a.photoPosition} sizes="300px" className="h-[340px] w-full max-w-[300px] md:h-[400px]" />
+              ) : (
+                <Placeholder label={`Portrait — ${a.name}`} arch className="h-[340px] w-full max-w-[300px] md:h-[400px]" />
+              )}
               <h3 className="mt-6 text-[28px] font-medium leading-[1.05] md:text-[32px]">{a.name}</h3>
               <p className="mt-2.5 text-xs font-bold uppercase tracking-[0.16em] text-champagne-deep">{a.position ?? a.positionNote}</p>
               <p className="prose-body mt-2.5">[Biography pending client approval]</p>

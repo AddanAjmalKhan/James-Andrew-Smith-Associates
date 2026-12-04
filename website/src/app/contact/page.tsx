@@ -32,7 +32,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
               <dt className="text-[11px] font-bold uppercase tracking-eyebrow text-champagne-deep">Email</dt>
               <dd className="mb-5 mt-1.5"><a className="underline underline-offset-4" href={`mailto:${site.email}`}>{site.email}</a></dd>
               <dt className="text-[11px] font-bold uppercase tracking-eyebrow text-champagne-deep">Telephone</dt>
-              <dd className="mb-5 mt-1.5">{site.phone}</dd>
+              <dd className="mb-5 mt-1.5"><a className="underline underline-offset-4" href={site.phoneHref}>{site.phone}</a></dd>
               <dt className="text-[11px] font-bold uppercase tracking-eyebrow text-champagne-deep">Business hours</dt>
               <dd className="mt-1.5">{site.hours}</dd>
             </dl>

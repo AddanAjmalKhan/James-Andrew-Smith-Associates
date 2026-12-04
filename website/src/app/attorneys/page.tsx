@@ -17,7 +17,7 @@ export default function AttorneysPage() {
       <PageHero
         crumb="Attorneys" eyebrow="The Team"
         title="Counsel for brands," em="in dispute and in growth."
-        lead="Only confirmed attorney information will be published. Everything else remains clearly marked as a placeholder until genuine details and photographs are supplied."
+        lead="Only confirmed attorney information will be published. Details not yet supplied remain clearly marked as placeholders."
       />
       <div className="container-page pb-16">
         {attorneys.map((a) => <AttorneyProfile key={a.slug} attorney={a} />)}

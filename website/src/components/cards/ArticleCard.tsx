@@ -10,7 +10,7 @@ export function ArticleCard({ article }: { article: Article }) {
       <Eyebrow className="mt-6 text-[11px]">{article.category}</Eyebrow>
       <h3 className="mt-3 text-[26px] font-medium leading-[1.12] transition-colors group-hover:text-champagne-deep md:text-[30px] md:leading-[1.1]">{article.title}</h3>
       <p className="mt-3.5 text-xs tracking-wide text-ink">
-        {article.draft && "Draft · "}{article.date ?? "[Date]"} · {article.author ?? "[Author]"}
+        {article.draft && "Draft · "}{article.date ?? "[Date]"}
       </p>
     </Link>
   );

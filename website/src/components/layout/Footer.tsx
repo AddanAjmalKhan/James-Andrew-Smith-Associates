@@ -34,7 +34,7 @@ export function Footer() {
             <address className="mt-5 flex flex-col gap-3 text-sm not-italic leading-relaxed text-ivory/85">
               <span>{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postalCode}<br />{site.address.country}</span>
               <a href={`mailto:${site.email}`} className="hover:text-champagne">{site.email}</a>
-              <span>Tel: {site.phone}</span>
+              <a href={site.phoneHref} className="hover:text-champagne">Tel: {site.phone}</a>
               <span>{site.hours}</span>
               <span>LinkedIn: {site.linkedin}</span>
             </address>
