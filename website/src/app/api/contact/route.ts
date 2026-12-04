@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { site } from "@/data/site";
 
 /**
  * Consultation inquiry endpoint. Sends the inquiry by email through Resend (https://resend.com).
@@ -96,6 +97,44 @@ export async function POST(request: Request) {
     }
   } catch {
     return NextResponse.json({ ok: false, error: "Email could not be sent" }, { status: 502 });
+  }
+
+  // Confirmation to the visitor. Best effort: a failure here must not fail the inquiry.
+  const firstName = name.split(/\s+/)[0];
+  const confirmation = [
+    `Hello ${firstName},`,
+    "",
+    `Thank you for contacting ${site.name}. We have received your inquiry about: ${area}.`,
+    "",
+    `We respond to inquiries during business hours (${site.hours}).`,
+    "",
+    "Please note:",
+    "- This message confirms receipt only. Contacting the firm or receiving this email does not create an attorney-client relationship.",
+    "- Please do not reply with confidential or privileged information.",
+    "",
+    `If your matter is urgent, you can call ${site.phone}.`,
+    "",
+    site.name,
+    `${site.address.street}, ${site.address.city}, ${site.address.region} ${site.address.postalCode}`,
+    "",
+    "Attorney advertising. This email is for general information and is not legal advice.",
+  ].join("\n");
+
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from,
+        to: [email],
+        reply_to: to,
+        subject: `We received your inquiry — ${site.name}`,
+        text: confirmation,
+      }),
+    });
+    if (!res.ok) console.error("[contact] confirmation email failed, status", res.status);
+  } catch {
+    console.error("[contact] confirmation email failed");
   }
 
   return NextResponse.json({ ok: true });
